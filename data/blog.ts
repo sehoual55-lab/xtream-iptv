@@ -7,6 +7,8 @@
 export type BlogPost = {
   slug: string;
   title: string;
+  /** Google title (60 characters max); the page heading keeps `title`. */
+  seoTitle?: string;
   description: string;
   keyword: string;
   category: string;
@@ -23,6 +25,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "xtream-iptv-tam-rehber-2026",
     title: "Xtream IPTV Nedir? 2026 Tam Rehber, Kurulum ve Fiyatlar",
+    seoTitle: "Xtream IPTV Nedir? 2026 Tam Rehber, Kurulum ve Fiyatlar",
     description:
       "Xtream IPTV nedir, nasıl çalışır, hangi cihazlarda kullanılır? Kurulum adımları, paket fiyatları ($39.99'dan başlayan) ve sık sorulan sorular tek rehberde.",
     keyword: "xtream iptv",
@@ -198,6 +201,7 @@ Xtream IPTV, uydu ya da kablo aboneliğine ihtiyaç duymadan binlerce kanalı ve
   {
     slug: "xtream-iptv-kodlari-nasil-alinir-girilir",
     title: "Xtream IPTV Kodları Nasıl Alınır ve Girilir? Adım Adım 2026",
+    seoTitle: "Xtream IPTV Kodları Nasıl Alınır ve Girilir? Adım Adım 2026",
     description:
       "Xtream IPTV kodları nedir, güvenli şekilde nereden alınır, Smart TV, Android, iPhone ve Fire TV'de nasıl girilir? Hatalar, çözümler ve paket fiyatları.",
     keyword: "xtream iptv kodları",
@@ -375,6 +379,7 @@ Xtream IPTV kodları üç basit bilgiden oluşur ve doğru kaynaktan alındığ�
   {
     slug: "xtream-iptv-kullanici-adi-sifre",
     title: "Xtream IPTV Kullanıcı Adı ve Şifre: Nedir, Nereden Alınır? 2026",
+    seoTitle: "Xtream IPTV Kullanıcı Adı ve Şifre: Nedir, Nereden Alınır?",
     description:
       "Xtream IPTV kullanıcı adı ve şifre nasıl alınır, nereye girilir, unutulursa ne yapılır? Güvenli giriş, sık hatalar ve $39.99'dan başlayan paketler.",
     keyword: "xtream iptv kullanıcı adı şifre",
@@ -557,6 +562,7 @@ Xtream IPTV kullanıcı adı ve şifreniz, aboneliğinizle birlikte size özel o
   {
     slug: "gunluk-guncel-calisan-xtream-iptv-kodlari",
     title: "Günlük Güncel Çalışan Xtream IPTV Kodları: Gerçekler ve Kalıcı Çözüm",
+    seoTitle: "Günlük Güncel Çalışan Xtream IPTV Kodları: Gerçekler 2026",
     description:
       "Günlük güncel çalışan Xtream IPTV kodları neden birkaç saatte kesiliyor? Ücretsiz kod listelerinin riskleri, kalıcı ve güvenli çözüm, paketler ve fiyatlar.",
     keyword: "günlük güncel çalışan xtream iptv kodları",
@@ -741,6 +747,7 @@ Bir kod kaynağını değerlendirirken şu dört soruya "evet" alamıyorsanız u
   {
     slug: "xtream-nedir-xtream-codes-api-rehberi",
     title: "Xtream Nedir? Xtream Codes API, Player ve IPTV Rehberi 2026",
+    seoTitle: "Xtream Nedir? Xtream Codes API, Player ve IPTV Rehberi 2026",
     description:
       "Xtream ne demek? Xtream Codes API nasıl çalışır, hangi uygulamalar destekler, M3U'dan farkı nedir? Kurulum, en iyi player'lar ve paket fiyatları.",
     keyword: "xtream",
@@ -928,6 +935,7 @@ Xtream, IPTV izlemeyi üç bilgiye indirgeyen ve kanal listesinden TV rehberine 
   {
     slug: "atak-iptv-nedir-alternatif-karsilastirma",
     title: "Atak IPTV Nedir? Özellikler, Alternatifler ve 2026 Karşılaştırma",
+    seoTitle: "Atak IPTV Nedir? Özellikler ve Alternatifler (2026)",
     description:
       "Atak IPTV arayanlar için tarafsız rehber: bir IPTV hizmetinde nelere bakmalı, Atak IPTV ile Xtream IPTV nasıl karşılaştırılır, paketler ve fiyatlar.",
     keyword: "atak iptv",

@@ -23,13 +23,15 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) return {};
-  return buildMetadata({
-    title: post.title,
+  const meta = buildMetadata({
+    title: post.seoTitle ?? post.title,
     description: post.description,
     path: `/blog/${post.slug}`,
     keywords: [post.keyword],
     image: post.cover,
   });
+  const t = (post.seoTitle ?? post.title).length > 46 ? { absolute: post.seoTitle ?? post.title } : (post.seoTitle ?? post.title);
+  return { ...meta, title: t };
 }
 
 export default async function BlogPostPage({
