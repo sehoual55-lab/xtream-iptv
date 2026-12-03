@@ -80,6 +80,7 @@ export default function RootLayout({
         <link rel="alternate" type="application/rss+xml" title={`${siteConfig.brand.name} Blog`} href="/feed.xml" />
       </head>
       <body className="min-h-screen font-sans">
+        <script src="/wa-lang.js" defer />
         {/* WA-ORDER */}<Script src="/wa-order.js?v=9" strategy="beforeInteractive" />
         <Header />
         <main>{children}</main>
