@@ -117,14 +117,14 @@ Tüm paketlerde kanal sayısı, film arşivi, 4K kalite, EPG ve 7/24 destek ayn�
 
 | Paket | Süre | Fiyat | Aylık maliyet | Bağlantı | |
 |---|---|---|---|---|---|
-| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
 
 Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %15 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
 
-Paketlerin güncel ayrıntılarını [fiyatlar sayfasında](/preise) görebilirsiniz. Hangi paketin size uygun olduğundan emin değilseniz [WhatsApp üzerinden](https://wa.me/16615413954?text=Merhaba!%20Xtream%20IPTV%20aboneli%C4%9Fi%20ile%20ilgileniyorum.%20Bana%20yard%C4%B1mc%C4%B1%20olabilir%20misiniz%3F) yazabilirsiniz.
+Paketlerin güncel ayrıntılarını [fiyatlar sayfasında](/preise) görebilirsiniz. Hangi paketin size uygun olduğundan emin değilseniz [WhatsApp üzerinden](https://wa.me/447412820613?text=Merhaba!%20Xtream%20IPTV%20aboneli%C4%9Fi%20ile%20ilgileniyorum.%20Bana%20yard%C4%B1mc%C4%B1%20olabilir%20misiniz%3F) yazabilirsiniz.
 
 ## Xtream IPTV İçin Gerekli İnternet Hızı
 
@@ -262,10 +262,10 @@ Xtream IPTV'de tüm paketler aynı içeriği sunar: 25.000+ TV kanalı, 100.000+
 
 | Paket | Süre | Fiyat | Aylık maliyet | Bağlantı | |
 |---|---|---|---|---|---|
-| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
 
 Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %15 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
 
@@ -445,10 +445,10 @@ Tüm paketlerde 25.000+ TV kanalı, 100.000+ film ve dizi, 4K/FHD/HD kalite, TV 
 
 | Paket | Süre | Fiyat | Aylık maliyet | Bağlantı | |
 |---|---|---|---|---|---|
-| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
 
 Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %15 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
 
@@ -523,7 +523,7 @@ Yeni başlayanlara önerimiz Xtream Codes girişidir: EPG ve film arşivi otomat
 
 Paket süreniz bittiğinde kullanıcı adınız ve şifreniz silinmez; yalnızca yayın erişimi durur ve uygulama "süre doldu" ya da "yetkisiz giriş" uyarısı verir. Yenilemek için:
 
-1. Süre bitmeden birkaç gün önce [WhatsApp hattımıza](https://wa.me/16615413954?text=Merhaba!%20Xtream%20IPTV%20aboneli%C4%9Fi%20ile%20ilgileniyorum.%20Bana%20yard%C4%B1mc%C4%B1%20olabilir%20misiniz%3F) yazın ve yenilemek istediğiniz paketi belirtin.
+1. Süre bitmeden birkaç gün önce [WhatsApp hattımıza](https://wa.me/447412820613?text=Merhaba!%20Xtream%20IPTV%20aboneli%C4%9Fi%20ile%20ilgileniyorum.%20Bana%20yard%C4%B1mc%C4%B1%20olabilir%20misiniz%3F) yazın ve yenilemek istediğiniz paketi belirtin.
 2. Ödemeyi tamamlayın.
 3. Hesabınız aynı kullanıcı adı ve şifreyle uzatılır; uygulamada hiçbir şey değiştirmeniz gerekmez.
 
@@ -661,10 +661,10 @@ Aşağıdaki paketlerin tamamında aynı içerik ve aynı kalite bulunur; yalnı
 
 | Paket | Süre | Fiyat | Aylık maliyet | Bağlantı | |
 |---|---|---|---|---|---|
-| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
 
 Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %15 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
 
@@ -707,7 +707,7 @@ Günde 20 dakika kod aramak ayda 10 saat demektir. Bu süreyi izlemeye ayırmak,
 
 Satın almadan önce yayın kalitesini kendi cihazınızda görmek istemeniz çok doğal. Bunun için "ücretsiz kod" listelerine değil, doğrudan sağlayıcıya başvurun:
 
-1. [WhatsApp hattımıza](https://wa.me/16615413954?text=Merhaba!%20Xtream%20IPTV%20aboneli%C4%9Fi%20ile%20ilgileniyorum.%20Bana%20yard%C4%B1mc%C4%B1%20olabilir%20misiniz%3F) hangi cihazda izleyeceğinizi yazın.
+1. [WhatsApp hattımıza](https://wa.me/447412820613?text=Merhaba!%20Xtream%20IPTV%20aboneli%C4%9Fi%20ile%20ilgileniyorum.%20Bana%20yard%C4%B1mc%C4%B1%20olabilir%20misiniz%3F) hangi cihazda izleyeceğinizi yazın.
 2. Size gönderilen deneme bilgilerini uygulamanıza girin; adımlar [Xtream Codes girişi](/xtream-codes) sayfasında.
 3. Akşam saatlerinde birkaç spor ve haber kanalı açarak kararlılığı test edin.
 4. Memnun kalırsanız aynı sohbet üzerinden paketinizi seçin; kalıcı bilgileriniz anında gelir.
@@ -858,10 +858,10 @@ Tüm paketler aynı içeriği sunar; fark yalnızca süredir. Uzun süre seçtik
 
 | Paket | Süre | Fiyat | Aylık maliyet | Bağlantı | |
 |---|---|---|---|---|---|
-| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
 
 Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %15 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
 
@@ -1023,10 +1023,10 @@ Tüm paketlerde aynı kanal arşivi, aynı film-dizi kütüphanesi, 4K kalite, E
 
 | Paket | Süre | Fiyat | Aylık maliyet | Bağlantı | |
 |---|---|---|---|---|---|
-| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/16615413954?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
 
 Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %15 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
 
@@ -1088,7 +1088,7 @@ Hayır. Aynı uygulamayı kullanmaya devam edebilir, yalnızca yeni Xtream Codes
 
 ### Xtream IPTV'de deneme var mı?
 
-Kısa süreli test için [WhatsApp hattımıza](https://wa.me/16615413954?text=Merhaba!%20Xtream%20IPTV%20aboneli%C4%9Fi%20ile%20ilgileniyorum.%20Bana%20yard%C4%B1mc%C4%B1%20olabilir%20misiniz%3F) yazabilirsiniz.
+Kısa süreli test için [WhatsApp hattımıza](https://wa.me/447412820613?text=Merhaba!%20Xtream%20IPTV%20aboneli%C4%9Fi%20ile%20ilgileniyorum.%20Bana%20yard%C4%B1mc%C4%B1%20olabilir%20misiniz%3F) yazabilirsiniz.
 
 ### Fiyatlara hangi özellikler dahil?
 
