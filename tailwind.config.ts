@@ -16,53 +16,53 @@ const config: Config = {
     },
     extend: {
       colors: {
-        // Deep graphite command-center base (kept under "charcoal" key so all
+        // Near-black base (kept under "charcoal" key so all
         // existing components adopt the new palette automatically)
         charcoal: {
-          950: "#090c10",
-          900: "#0d1117",
-          800: "#131a24",
-          700: "#1b2431",
-          600: "#27313f",
-          500: "#3a4657",
+          950: "#0a0a0d",
+          900: "#0f0f13",
+          800: "#16161b",
+          700: "#1f1f26",
+          600: "#2c2c35",
+          500: "#3f3f4a",
         },
         graphite: {
-          950: "#090c10",
-          900: "#0d1117",
-          800: "#131a24",
-          700: "#1b2431",
-          600: "#27313f",
-          500: "#3a4657",
+          950: "#0a0a0d",
+          900: "#0f0f13",
+          800: "#16161b",
+          700: "#1f1f26",
+          600: "#2c2c35",
+          500: "#3f3f4a",
         },
-        // Electric orange primary accent (kept under "gold" key for reuse)
+        // Netflix-style red primary accent (kept under "gold" key for reuse)
         gold: {
-          light: "#ffb266",
-          DEFAULT: "#ff7a00",
-          400: "#ff8f2e",
-          500: "#e56e00",
-          dark: "#b35600",
+          light: "#ff4d57",
+          DEFAULT: "#e50914",
+          400: "#ff2a36",
+          500: "#c40812",
+          dark: "#8f0610",
         },
         orange: {
-          light: "#ffb266",
-          DEFAULT: "#ff7a00",
-          400: "#ff8f2e",
-          500: "#e56e00",
-          dark: "#b35600",
+          light: "#ff4d57",
+          DEFAULT: "#e50914",
+          400: "#ff2a36",
+          500: "#c40812",
+          dark: "#8f0610",
         },
-        // Ice blue secondary accent (kept under "cyan" key for reuse)
+        // Soft rose secondary accent (kept under "cyan" key for reuse)
         cyan: {
-          light: "#a5defb",
-          DEFAULT: "#4fc3f7",
-          400: "#6fceff",
-          500: "#29b6f6",
-          dark: "#0288d1",
+          light: "#ffc2c5",
+          DEFAULT: "#ff7a82",
+          400: "#ff959b",
+          500: "#ff5c66",
+          dark: "#d93a44",
         },
         ice: {
-          light: "#a5defb",
-          DEFAULT: "#4fc3f7",
-          400: "#6fceff",
-          500: "#29b6f6",
-          dark: "#0288d1",
+          light: "#ffc2c5",
+          DEFAULT: "#ff7a82",
+          400: "#ff959b",
+          500: "#ff5c66",
+          dark: "#d93a44",
         },
         silver: {
           light: "#e6edf3",
@@ -89,8 +89,8 @@ const config: Config = {
         "5xl": "2.5rem",
       },
       boxShadow: {
-        glow: "0 0 45px -10px rgba(255, 122, 0, 0.5)",
-        "glow-ice": "0 0 45px -10px rgba(79, 195, 247, 0.5)",
+        glow: "0 0 45px -10px rgba(229, 9, 20, 0.55)",
+        "glow-ice": "0 0 45px -10px rgba(255, 122, 130, 0.45)",
         "glow-emerald": "0 0 40px -10px rgba(16, 185, 129, 0.4)",
         card: "0 10px 45px -14px rgba(0, 0, 0, 0.8)",
         "card-hover": "0 24px 70px -14px rgba(0, 0, 0, 0.9)",
@@ -98,14 +98,14 @@ const config: Config = {
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
         // "gold-gradient" is now the electric-orange gradient (reused across components)
-        "gold-gradient": "linear-gradient(135deg, #ffb266 0%, #ff7a00 50%, #b35600 100%)",
-        "orange-gradient": "linear-gradient(135deg, #ffb266 0%, #ff7a00 50%, #b35600 100%)",
-        "ice-gradient": "linear-gradient(135deg, #a5defb 0%, #4fc3f7 50%, #0288d1 100%)",
-        "cyan-gradient": "linear-gradient(135deg, #a5defb 0%, #4fc3f7 50%, #0288d1 100%)",
+        "gold-gradient": "linear-gradient(135deg, #ff4d57 0%, #e50914 55%, #8f0610 100%)",
+        "orange-gradient": "linear-gradient(135deg, #ff4d57 0%, #e50914 55%, #8f0610 100%)",
+        "ice-gradient": "linear-gradient(135deg, #ffc2c5 0%, #ff7a82 50%, #d93a44 100%)",
+        "cyan-gradient": "linear-gradient(135deg, #ffc2c5 0%, #ff7a82 50%, #d93a44 100%)",
         "emerald-gradient": "linear-gradient(135deg, #6ee7b7 0%, #10b981 50%, #047857 100%)",
-        "premium-gradient": "linear-gradient(135deg, rgba(255,122,0,0.9) 0%, rgba(79,195,247,0.85) 100%)",
+        "premium-gradient": "linear-gradient(135deg, rgba(229,9,20,0.92) 0%, rgba(143,6,16,0.9) 100%)",
         "grid-lines":
-          "linear-gradient(rgba(79,195,247,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(79,195,247,0.06) 1px, transparent 1px)",
+          "linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px)",
       },
       keyframes: {
         "fade-up": {
@@ -148,6 +148,14 @@ const config: Config = {
           "0%": { backgroundPosition: "0 0" },
           "100%": { backgroundPosition: "48px 48px" },
         },
+        "poster-up": {
+          "0%": { transform: "translateY(0)" },
+          "100%": { transform: "translateY(-50%)" },
+        },
+        "poster-down": {
+          "0%": { transform: "translateY(-50%)" },
+          "100%": { transform: "translateY(0)" },
+        },
       },
       animation: {
         "fade-up": "fade-up 0.6s ease-out forwards",
@@ -160,6 +168,8 @@ const config: Config = {
         ping2: "ping2 2.4s cubic-bezier(0,0,0.2,1) infinite",
         "data-stream": "data-stream 3s linear infinite",
         "grid-pan": "grid-pan 8s linear infinite",
+        "poster-up": "poster-up 80s linear infinite",
+        "poster-down": "poster-down 80s linear infinite",
       },
     },
   },

@@ -49,7 +49,7 @@ export function Steps() {
               transition={{ duration: 0.5, delay: i * 0.12 }}
               className="relative text-center"
             >
-              <div className="relative mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-gold-gradient text-charcoal-950 shadow-glow">
+              <div className="relative mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-gold-gradient text-white shadow-glow">
                 <s.icon className="h-7 w-7" />
                 <span className="absolute -right-2 -top-2 flex h-6 w-6 items-center justify-center rounded-full bg-charcoal-800 text-xs font-bold text-cyan ring-1 ring-cyan/30">
                   {i + 1}

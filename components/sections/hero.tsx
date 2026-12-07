@@ -1,93 +1,126 @@
-"use client";
-
+import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
-import { Play, ShieldCheck, Zap, ArrowRight, Signal } from "lucide-react";
+import { ArrowRight, MessageCircle, Star, Zap, MonitorPlay, Headphones } from "lucide-react";
 import { siteConfig, buildWhatsAppLink } from "@/config/site.config";
+import { plans, formatPrice } from "@/config/pricing.config";
+import type { MediaItem } from "@/lib/tmdb";
+import { getDict, fill, localePath, NUMBER_LOCALES, type Lang } from "@/lib/i18n";
+import { cn } from "@/lib/utils";
 
-export function Hero() {
+const COLUMNS = 7;
+const PER_COLUMN = 6;
+const chipIcons = [Zap, MonitorPlay, Headphones];
+
+/** Spreads the posters over the columns, each column starting at a different poster. */
+function posterColumns(posters: MediaItem[]): MediaItem[][] {
+  if (!posters.length) return [];
+  return Array.from({ length: COLUMNS }, (_, c) =>
+    Array.from({ length: PER_COLUMN }, (_, r) => posters[(c * 3 + r * COLUMNS) % posters.length])
+  );
+}
+
+export function Hero({ posters, lang = "tr" }: { posters: MediaItem[]; lang?: Lang }) {
+  const d = getDict(lang);
+  const t = d.hero;
+  const columns = posterColumns(posters);
+  const fromPrice = Math.min(...plans.map((p) => p.price));
+  const rating = lang === "en" ? siteConfig.trust.rating.replace(",", ".") : siteConfig.trust.rating;
+
   return (
-    <section className="relative overflow-hidden pt-28 md:pt-36">
-      <div className="pointer-events-none absolute inset-0 grid-bg-animated opacity-40" />
-      <div className="pointer-events-none absolute -top-32 left-1/2 h-[460px] w-[720px] -translate-x-1/2 rounded-full bg-orange/15 blur-[140px]" />
-      <div className="pointer-events-none absolute right-1/4 top-24 h-[360px] w-[360px] rounded-full bg-ice/12 blur-[130px]" />
+    <section className="relative isolate flex min-h-[100svh] items-center overflow-hidden pb-16 pt-28 md:pb-24 md:pt-32">
+      {/* Poster wall */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+        <div className="absolute -inset-x-[20%] -inset-y-[30%] flex justify-center gap-3 [transform:rotate(-9deg)] md:gap-4">
+          {columns.map((col, ci) => (
+            <div
+              key={ci}
+              className={cn(
+                "flex w-28 shrink-0 flex-col gap-3 motion-reduce:animate-none sm:w-36 md:w-44 md:gap-4",
+                ci % 2 ? "animate-poster-down" : "animate-poster-up"
+              )}
+              style={{ animationDuration: `${70 + ci * 9}s` }}
+            >
+              {[...col, ...col].map((p, i) => (
+                <div
+                  key={`${p.id}-${i}`}
+                  className="relative aspect-[2/3] shrink-0 overflow-hidden rounded-xl bg-charcoal-800 ring-1 ring-white/[0.06] md:rounded-2xl"
+                >
+                  <Image src={p.poster} alt="" fill sizes="176px" className="object-cover" fetchPriority="low" />
+                </div>
+              ))}
+            </div>
+          ))}
+        </div>
+        {/* Darkening so the text stays readable */}
+        <div className="absolute inset-0 bg-charcoal-950/40" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_60%_at_50%_45%,rgba(10,10,13,0.9)_0%,rgba(10,10,13,0.62)_50%,rgba(10,10,13,0.15)_100%)]" />
+        <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-charcoal-950 to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-charcoal-900 via-charcoal-900/80 to-transparent" />
+        <div className="absolute left-1/2 top-1/3 h-[420px] w-[760px] -translate-x-1/2 rounded-full bg-gold/25 blur-[140px] mix-blend-screen" />
+      </div>
 
       <div className="container relative">
         <div className="mx-auto max-w-4xl text-center">
-          <motion.h1
-            initial={{ y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.05 }}
-            className="font-display text-4xl font-extrabold leading-[1.06] tracking-tight text-white text-balance sm:text-6xl md:text-7xl"
-          >
-            Xtream IPTV{" "}
-            <span className="text-gold-gradient">Komuta Merkezi</span>
-          </motion.h1>
+          <p className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-charcoal-950/60 px-4 py-1.5 text-sm text-silver backdrop-blur">
+            <span className="flex gap-0.5" aria-hidden>
+              {Array.from({ length: 5 }).map((_, i) => (
+                <Star key={i} className="h-3.5 w-3.5 fill-gold-light text-gold-light" />
+              ))}
+            </span>
+            {fill(t.rating, {
+              rating,
+              count: siteConfig.trust.reviewCount.toLocaleString(NUMBER_LOCALES[lang]),
+            })}
+          </p>
 
-          <motion.p
-            initial={{ y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.12 }}
-            className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-silver sm:text-xl"
-          >
-            130.000+ canlı kanal ve 140.000+ film &amp; dizi, gerçek 4K kalitede.
-            Codes girişi, anında aktivasyon ve tüm cihazlarda oynatıcı desteği —
-            binlerce yayını yöneten yüksek teknolojili platform.
-          </motion.p>
+          <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-white text-balance drop-shadow-[0_4px_30px_rgba(0,0,0,0.6)] sm:text-6xl md:text-7xl">
+            {t.titleA} <span className="text-gold-gradient">{t.titleB}</span>
+          </h1>
 
-          <motion.div
-            initial={{ y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.18 }}
-            className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row"
-          >
-            <Link href="/preise" className="btn-premium w-full text-base sm:w-auto">
-              Sisteme Bağlan <ArrowRight className="h-4 w-4" />
+          <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-silver-light sm:text-xl">{t.subtitle}</p>
+
+          <p className="mt-7 inline-flex items-baseline gap-2 rounded-2xl border border-gold/30 bg-gold/10 px-5 py-2.5 backdrop-blur">
+            <span className="text-sm text-silver">{t.priceFrom}</span>
+            <span className="font-display text-2xl font-extrabold text-white">
+              {formatPrice(fromPrice, siteConfig.locale.currencySymbol)}
+            </span>
+            <span className="text-sm text-silver">{t.pricePeriod}</span>
+          </p>
+
+          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <Link href={localePath(lang, "/preise")} className="btn-premium w-full text-base sm:w-auto">
+              {t.cta} <ArrowRight className="h-4 w-4" />
             </Link>
             <a
-              href={buildWhatsAppLink()}
+              href={buildWhatsAppLink(d.common.whatsappDefault)}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-ghost w-full text-base sm:w-auto"
+              className="btn-ghost w-full bg-charcoal-950/50 text-base sm:w-auto"
             >
-              <Play className="h-4 w-4 fill-current" /> WhatsApp Destek
+              <MessageCircle className="h-4 w-4" /> {d.common.whatsapp}
             </a>
-          </motion.div>
+          </div>
 
-          <motion.div
-            initial={{ y: 10 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.6, delay: 0.28 }}
-            className="mt-7 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono text-xs text-silver-500"
-          >
-            <span className="inline-flex items-center gap-1.5">
-              <Zap className="h-4 w-4 text-orange" /> ANINDA AKTİVASYON
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <ShieldCheck className="h-4 w-4 text-emerald" /> GÜVENLİ &amp; YASAL
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <Signal className="h-4 w-4 text-ice" /> %99,9 UPTIME
-            </span>
-          </motion.div>
+          <ul className="mt-7 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-silver">
+            {t.chips.map((c, i) => {
+              const Icon = chipIcons[i] ?? Zap;
+              return (
+                <li key={c} className="inline-flex items-center gap-1.5">
+                  <Icon className="h-4 w-4 text-gold-light" /> {c}
+                </li>
+              );
+            })}
+          </ul>
         </div>
 
-        {/* Merkezi istatistik çubuğu */}
-        <motion.div
-          initial={{ y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.35 }}
-          className="hud mx-auto mt-16 grid max-w-4xl grid-cols-2 gap-px overflow-hidden rounded-4xl md:grid-cols-4"
-        >
-          {siteConfig.heroStats.map((s) => (
-            <div key={s.label} className="bg-charcoal-800/30 px-6 py-7 text-center">
+        <div className="mx-auto mt-14 grid max-w-4xl grid-cols-2 gap-px overflow-hidden rounded-3xl border border-white/[0.08] bg-white/[0.06] backdrop-blur-xl md:grid-cols-4">
+          {t.stats.map((s) => (
+            <div key={s.label} className="bg-charcoal-950/70 px-6 py-6 text-center">
               <div className="font-display text-2xl font-bold text-white md:text-3xl">{s.value}</div>
-              <div className="mt-1 font-mono text-[10px] uppercase tracking-wider text-silver-500 md:text-xs">
-                {s.label}
-              </div>
+              <div className="mt-1 text-xs uppercase tracking-wider text-silver-500">{s.label}</div>
             </div>
           ))}
-        </motion.div>
+        </div>
       </div>
     </section>
   );

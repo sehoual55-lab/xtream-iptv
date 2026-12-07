@@ -2,11 +2,12 @@ import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { JsonLd } from "@/components/jsonld";
 import { breadcrumbJsonLd } from "@/lib/seo";
+import { getDict, type Lang } from "@/lib/i18n";
 
 export type Crumb = { name: string; path: string };
 
-export function Breadcrumbs({ items }: { items: Crumb[] }) {
-  const full: Crumb[] = [{ name: "Ana Sayfa", path: "/" }, ...items];
+export function Breadcrumbs({ items, lang = "tr" }: { items: Crumb[]; lang?: Lang }) {
+  const full: Crumb[] = [{ name: getDict(lang).common.home, path: lang === "tr" ? "/" : `/${lang}` }, ...items];
   return (
     <nav aria-label="Breadcrumb" className="container pt-24 md:pt-28">
       <JsonLd data={breadcrumbJsonLd(full)} />

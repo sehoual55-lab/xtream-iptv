@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { siteConfig, buildWhatsAppLink } from "@/config/site.config";
+import { hreflangs, isTranslatedPath, localePath, LOCALES, OG_LOCALES, type Lang } from "@/lib/i18n/config";
 
 type SeoParams = {
   title: string;
@@ -7,6 +8,10 @@ type SeoParams = {
   path?: string;
   keywords?: string[];
   image?: string;
+  /** Page language (default Turkish). `path` is always the Turkish path, e.g. "/preise". */
+  lang?: Lang;
+  /** Use the title as is, without the " | Xtream IPTV" suffix. */
+  absoluteTitle?: boolean;
 };
 
 /** Baut vollständige Next.js-Metadaten inkl. OG & Twitter Cards. */
@@ -16,18 +21,25 @@ export function buildMetadata({
   path = "/",
   keywords,
   image,
+  lang = "tr",
+  absoluteTitle = false,
 }: SeoParams): Metadata {
-  const url = `${siteConfig.url}${path}`;
+  const url = `${siteConfig.url}${localePath(lang, path)}`;
+  const translated = isTranslatedPath(path);
   const ogImage = image ?? siteConfig.seo.ogImage;
 
   return {
-    title,
+    title: absoluteTitle ? { absolute: title } : title,
     description,
     keywords: keywords ?? [...siteConfig.seo.keywords],
-    alternates: { canonical: url, languages: { tr: url, "tr-TR": url, "x-default": url } },
+    alternates: {
+      canonical: url,
+      languages: translated ? hreflangs(siteConfig.url, path) : { tr: url, "x-default": url },
+    },
     openGraph: {
       type: "website",
-      locale: siteConfig.locale.ogLocale,
+      locale: OG_LOCALES[lang],
+      alternateLocale: translated ? LOCALES.filter((l) => l !== lang).map((l) => OG_LOCALES[l]) : undefined,
       url,
       siteName: siteConfig.brand.name,
       title,
@@ -102,14 +114,14 @@ export function websiteJsonLd() {
 }
 
 /** JSON-LD: WebPage (tarihli) — her sayfanın yayın/güncelleme tarihini AI ve Google'a bildirir. */
-export function webPageJsonLd(opts: { title: string; description: string; path: string; published?: string; modified?: string }) {
+export function webPageJsonLd(opts: { title: string; description: string; path: string; published?: string; modified?: string; lang?: Lang }) {
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
     name: opts.title,
     description: opts.description,
-    url: `${siteConfig.url}${opts.path}`,
-    inLanguage: siteConfig.locale.language,
+    url: `${siteConfig.url}${localePath(opts.lang ?? "tr", opts.path)}`,
+    inLanguage: opts.lang ?? siteConfig.locale.language,
     datePublished: opts.published ?? siteConfig.dates.published,
     dateModified: opts.modified ?? siteConfig.dates.updated,
     isPartOf: { "@id": `${siteConfig.url}/#website` },
@@ -135,11 +147,12 @@ export function productJsonLd(plan: {
   name: string;
   price: number;
   description: string;
+  lang?: Lang;
 }) {
   return {
     "@context": "https://schema.org",
     "@type": "Product",
-    name: `${plan.name} IPTV Paket`,
+    name: plan.lang && plan.lang !== "tr" ? `${plan.name} Xtream IPTV` : `${plan.name} IPTV Paket`,
     description: plan.description,
     image: `${siteConfig.url}${siteConfig.seo.ogImage}`,
     brand: { "@type": "Brand", name: siteConfig.brand.name },
@@ -148,7 +161,7 @@ export function productJsonLd(plan: {
       price: plan.price.toFixed(2),
       priceCurrency: siteConfig.locale.currency,
       availability: "https://schema.org/InStock",
-      url: `${siteConfig.url}/preise`,
+      url: `${siteConfig.url}${localePath(plan.lang ?? "tr", "/preise")}`,
     },
     aggregateRating: {
       "@type": "AggregateRating",

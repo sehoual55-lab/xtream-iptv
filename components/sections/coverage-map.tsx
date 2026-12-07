@@ -34,7 +34,7 @@ export function CoverageMap() {
             {/* radar sweep */}
             <div className="pointer-events-none absolute left-1/2 top-1/2 h-[140%] w-[140%] -translate-x-1/2 -translate-y-1/2">
               <div className="absolute inset-0 animate-radar rounded-full" style={{
-                background: "conic-gradient(from 0deg, rgba(79,195,247,0.18) 0deg, transparent 60deg)",
+                background: "conic-gradient(from 0deg, rgba(229,9,20,0.18) 0deg, transparent 60deg)",
               }} />
             </div>
             {/* radar rings */}

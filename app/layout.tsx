@@ -56,7 +56,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0a0b0d",
+  themeColor: "#0a0a0d",
   width: "device-width",
   initialScale: 1,
 };
@@ -69,6 +69,13 @@ export default function RootLayout({
   return (
     <html lang={siteConfig.locale.language}>
       <head>
+        {/* Translated pages live under /fr, /de, /en, /es, /nl: set the page language before anything else runs */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              '(function(){var l=location.pathname.split("/")[1];if(["fr","de","en","es","nl"].indexOf(l)>-1)document.documentElement.lang=l;})();',
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd()) }}

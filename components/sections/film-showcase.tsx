@@ -2,8 +2,10 @@ import Image from "next/image";
 import { Star } from "lucide-react";
 import type { MediaItem } from "@/lib/tmdb";
 import { SectionHeading } from "@/components/section-heading";
+import { getDict, fill, type Lang } from "@/lib/i18n";
 
-export function FilmShowcase({ posters }: { posters: MediaItem[] }) {
+export function FilmShowcase({ posters, lang = "tr" }: { posters: MediaItem[]; lang?: Lang }) {
+  const t = getDict(lang).film;
   // İki sıra için afişleri çoğalt (sonsuz kayan şerit)
   const row = [...posters, ...posters];
 
@@ -12,13 +14,12 @@ export function FilmShowcase({ posters }: { posters: MediaItem[] }) {
       <div className="pointer-events-none absolute left-1/2 top-0 h-72 w-[640px] -translate-x-1/2 rounded-full bg-orange/5 blur-[120px]" />
       <div className="container relative">
         <SectionHeading
-          eyebrow="// BU HAFTA YENİ"
           title={
             <>
-              Kütüphanende <span className="text-gold-gradient">yeni içerikler</span>
+              {t.titleA} <span className="text-gold-gradient">{t.titleB}</span>
             </>
           }
-          subtitle="Kütüphanemizdeki en popüler içeriklerden dönüşümlü bir seçki – her hafta güncellenir, her zaman 4K kalitede."
+          subtitle={t.subtitle}
         />
       </div>
 
@@ -34,7 +35,7 @@ export function FilmShowcase({ posters }: { posters: MediaItem[] }) {
             >
               <Image
                 src={item.poster}
-                alt={item.title ? `${item.title} – film afişi` : "Film ve dizi afişi"}
+                alt={item.title ? fill(t.posterAlt, { title: item.title }) : t.posterAltFallback}
                 fill
                 sizes="(max-width: 640px) 192px, 256px"
                 className="object-cover transition-transform duration-500 group-hover:scale-105"

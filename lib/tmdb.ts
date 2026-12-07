@@ -37,7 +37,7 @@ async function fetchTmdb(path: string): Promise<TmdbResult[]> {
   if (!key) return [];
   try {
     const res = await fetch(
-      `${TMDB_BASE}${path}${path.includes("?") ? "&" : "?"}api_key=${key}&language=de-DE`,
+      `${TMDB_BASE}${path}${path.includes("?") ? "&" : "?"}api_key=${key}&language=en-US`,
       { next: { revalidate: 60 * 60 * 12 } } // 12h Cache
     );
     if (!res.ok) return [];

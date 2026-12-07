@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site.config";
 import { blogPosts } from "@/data/blog";
+import { PREFIXED_LOCALES, hreflangs, isTranslatedPath, localePath } from "@/lib/i18n/config";
 
 export const dynamic = "force-static";
 
@@ -30,7 +31,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: now,
     changeFrequency: r.freq,
     priority: r.priority,
+    ...(isTranslatedPath(r.path) ? { alternates: { languages: hreflangs(base, r.path) } } : {}),
   }));
+
+  // The same pages in French, German, English, Spanish and Dutch
+  const translated: MetadataRoute.Sitemap = staticRoutes
+    .filter((r) => isTranslatedPath(r.path))
+    .flatMap((r) =>
+      PREFIXED_LOCALES.map((lang) => ({
+        url: `${base}${localePath(lang, r.path)}`,
+        lastModified: now,
+        changeFrequency: r.freq,
+        priority: Math.round(r.priority * 0.9 * 100) / 100,
+        alternates: { languages: hreflangs(base, r.path) },
+      }))
+    );
 
   const posts: MetadataRoute.Sitemap = blogPosts.map((p) => ({
     url: `${base}/blog/${p.slug}`,
@@ -39,5 +54,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...routes, ...posts];
+  return [...routes, ...translated, ...posts];
 }
