@@ -4,11 +4,12 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Play } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { buildWhatsAppLink } from "@/config/site.config";
 import { chrome } from "@/lib/i18n/chrome";
 import { localePath, splitLangPath } from "@/lib/i18n/config";
 import { LanguageSwitcher } from "@/components/language-switcher";
+import { LogoMark } from "@/components/logo-mark";
 import { cn } from "@/lib/utils";
 
 export function Header() {
@@ -38,9 +39,7 @@ export function Header() {
     >
       <nav className="container flex h-16 items-center justify-between md:h-20">
         <Link href={localePath(lang, "/")} className="flex items-center gap-2.5" aria-label={t.homeAria}>
-          <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-gold-gradient shadow-glow">
-            <Play className="h-5 w-5 translate-x-[1.5px] text-white" fill="currentColor" strokeLinejoin="round" />
-          </span>
+          <LogoMark />
           <span className="font-display text-xl font-bold tracking-tight text-white">
             Xtream<span className="ml-1.5 text-gold-gradient">IPTV</span>
           </span>

@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Play, MessageCircle, ShieldCheck, Zap, Headphones } from "lucide-react";
+import { MessageCircle, ShieldCheck, Zap, Headphones } from "lucide-react";
+import { LogoMark } from "@/components/logo-mark";
 import { siteConfig, buildWhatsAppLink } from "@/config/site.config";
 import { chrome } from "@/lib/i18n/chrome";
 import { localePath, splitLangPath, NUMBER_LOCALES } from "@/lib/i18n/config";
@@ -39,9 +40,7 @@ export function Footer() {
         <div className="grid gap-10 lg:grid-cols-5">
           <div className="lg:col-span-2">
             <Link href={localePath(lang, "/")} className="flex items-center gap-2.5">
-              <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-gold-gradient">
-                <Play className="h-5 w-5 translate-x-[1.5px] text-white" fill="currentColor" strokeLinejoin="round" />
-              </span>
+          <LogoMark />
               <span className="font-display text-xl font-bold text-white">
                 Xtream<span className="ml-1.5 text-gold-gradient">IPTV</span>
               </span>
