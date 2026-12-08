@@ -7,7 +7,8 @@ import type { MediaItem } from "@/lib/tmdb";
 import { getDict, fill, localePath, NUMBER_LOCALES, type Lang } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
-const COLUMNS = 7;
+const COLUMNS = 14;
+const MOBILE_COLUMNS = 7; /* the others only show on wide screens */
 const PER_COLUMN = 6;
 const chipIcons = [Zap, MonitorPlay, Headphones];
 
@@ -35,10 +36,11 @@ export function Hero({ posters, lang = "tr" }: { posters: MediaItem[]; lang?: La
             <div
               key={ci}
               className={cn(
-                "flex w-28 shrink-0 flex-col gap-3 motion-reduce:animate-none sm:w-36 md:w-44 md:gap-4",
+                "w-28 shrink-0 flex-col gap-3 motion-reduce:animate-none sm:w-36 md:w-44 md:gap-4",
+                Math.abs(ci - (COLUMNS - 1) / 2) < MOBILE_COLUMNS / 2 ? "flex" : "hidden lg:flex",
                 ci % 2 ? "animate-poster-down" : "animate-poster-up"
               )}
-              style={{ animationDuration: `${70 + ci * 9}s` }}
+              style={{ animationDuration: `${70 + (ci % 7) * 9}s` }}
             >
               {[...col, ...col].map((p, i) => (
                 <div
