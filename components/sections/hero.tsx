@@ -27,7 +27,7 @@ export function Hero({ posters, lang = "tr" }: { posters: MediaItem[]; lang?: La
   const rating = lang === "en" ? siteConfig.trust.rating.replace(",", ".") : siteConfig.trust.rating;
 
   return (
-    <section className="relative isolate flex min-h-[100svh] items-center overflow-hidden pb-16 pt-28 md:pb-24 md:pt-32">
+    <section className="relative isolate flex items-center overflow-hidden pb-14 pt-24 md:min-h-[100svh] md:pb-24 md:pt-32">
       {/* Poster wall */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute -inset-x-[20%] -inset-y-[30%] flex justify-center gap-3 [transform:rotate(-9deg)] md:gap-4">

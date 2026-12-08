@@ -51,12 +51,12 @@ export async function HomePage({ lang = "tr" }: { lang?: Lang }) {
       />
 
       <Hero posters={posters} lang={lang} />
+      <Pricing lang={lang} />
       <Dashboard lang={lang} />
       <Trusted lang={lang} />
       <SupportedDevices lang={lang} />
       <Categories lang={lang} />
       <FilmShowcase posters={posters} lang={lang} />
-      <Pricing lang={lang} />
       <InstallationGuides lang={lang} />
       <Testimonials lang={lang} />
 
