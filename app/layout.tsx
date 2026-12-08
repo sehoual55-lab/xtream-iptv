@@ -12,6 +12,7 @@ import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
+import { StickyCta } from "@/components/sticky-cta";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -92,6 +93,7 @@ export default function RootLayout({
         <Header />
         <main>{children}</main>
         <Footer />
+        <StickyCta />
         <WhatsAppFloat />
         <Script src="/xtream-checkout.js" strategy="afterInteractive" />
       </body>
