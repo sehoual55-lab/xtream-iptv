@@ -161,7 +161,7 @@ function PlanCard({ plan, index, t }: { plan: Plan; index: number; t: T }) {
               <span
                 className={cn(
                   "mt-px flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full",
-                  hot ? "bg-gold text-white" : "bg-white/[0.08] text-gold-light"
+                  "bg-gold text-white"
                 )}
               >
                 <Check className="h-3 w-3" strokeWidth={3} />

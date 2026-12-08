@@ -209,6 +209,30 @@ body{background:radial-gradient(900px 520px at 85% -10%,rgba(229,9,20,.22),trans
 .ok .ic{background:rgba(229,9,20,.12);border-color:rgba(229,9,20,.45);color:#ff4d57}
 .ok .id{color:#ff4d57}
 .err{color:#f87171}.okm{color:#4ade80}.fld.bad .in{border-color:#ef4444}.fld.good .in{border-color:#22c55e}
+/* opening animation */
+@keyframes ckUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes ckFade{from{opacity:0}to{opacity:1}}
+@keyframes ckWall{from{opacity:0;transform:rotate(-8deg) scale(1.45)}to{opacity:.22;transform:rotate(-8deg) scale(1.2)}}
+@keyframes ckPop{0%{opacity:0;transform:scale(.92)}60%{opacity:1;transform:scale(1.02)}100%{transform:none}}
+@keyframes ckLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.top{animation:ckFade .5s ease both}
+.lft{animation:ckUp .7s cubic-bezier(.2,.7,.2,1) .05s both}
+.lft .wall{animation:ckWall 1.4s cubic-bezier(.2,.7,.2,1) both}
+.lft .p5card{animation:ckPop .7s cubic-bezier(.2,.7,.2,1) .25s both}
+.ft li{animation:ckUp .5s cubic-bezier(.2,.7,.2,1) both}
+.ft li:nth-child(1){animation-delay:.4s}.ft li:nth-child(2){animation-delay:.45s}.ft li:nth-child(3){animation-delay:.5s}.ft li:nth-child(4){animation-delay:.55s}.ft li:nth-child(5){animation-delay:.6s}.ft li:nth-child(6){animation-delay:.65s}.ft li:nth-child(7){animation-delay:.7s}.ft li:nth-child(8){animation-delay:.75s}.ft li:nth-child(n+9){animation-delay:.8s}
+.frm .bk{animation:ckFade .5s ease .1s both}
+.frm .steps{animation:ckUp .6s cubic-bezier(.2,.7,.2,1) .15s both}
+.steps.s1::after{transform-origin:left;animation:ckLine .8s cubic-bezier(.2,.7,.2,1) .5s both}
+.frm h2{animation:ckUp .6s cubic-bezier(.2,.7,.2,1) .22s both}
+.frm .sub,.frm .msum{animation:ckUp .6s cubic-bezier(.2,.7,.2,1) .28s both}
+.frm .offer{animation:ckUp .6s cubic-bezier(.2,.7,.2,1) .34s both}
+.frm .wcard{animation:ckUp .75s cubic-bezier(.2,.7,.2,1) .4s both}
+.frm .pay{animation:ckUp .6s cubic-bezier(.2,.7,.2,1) .55s both}
+.frm .trust{animation:ckUp .6s cubic-bezier(.2,.7,.2,1) .62s both}
+.frm .rate,.frm .wad,.frm .pnote{animation:ckUp .6s cubic-bezier(.2,.7,.2,1) .7s both}
+.pr.bump{animation:ckPop .35s ease both}
+@media(prefers-reduced-motion:reduce){.top,.lft,.lft .wall,.lft .p5card,.ft li,.frm *,.steps.s1::after,.pr.bump{animation:none!important}}
 </style>
 </head>
 <body>
@@ -415,6 +439,7 @@ body{background:radial-gradient(900px 520px at 85% -10%,rgba(229,9,20,.22),trans
   document.addEventListener('click',function(e){if(!wrap.contains(e.target))close()});
   sync();setInterval(sync,500);
 })();</script>
+<script>/* price bump on change */(function(){var pa=document.getElementById('pa');if(!pa)return;var pr=pa.closest('.pr'),last=pa.textContent;new MutationObserver(function(){if(pa.textContent===last)return;last=pa.textContent;pr.classList.remove('bump');void pr.offsetWidth;pr.classList.add('bump')}).observe(pa,{childList:true,characterData:true,subtree:true})})();</script>
 </body>
 </html>
 
