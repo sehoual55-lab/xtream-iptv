@@ -335,22 +335,23 @@ body{background:radial-gradient(900px 520px at 85% -10%,rgba(229,9,20,.22),trans
     var okE=RE.test(em),okP=tel.length>=6&&(cc+tel).length<=15;
     bad('fe',!okE);bad('fp',!okP);if(!okE||!okP)return;
     ordered=true;$('go').disabled=true;$('gol').textContent=C.sending;$('gerr').style.display='none';
-    post('send.php',{lang:C.lang,pack:C.plans[pack].key,conn:n,email:em,cc:cc,phone:tel,website:$('website').value})
+    /* auto-WhatsApp: the client always lands in WhatsApp. With the order number when the
+       server answers fast, otherwise (slow/failed reply) with the plan details. The order
+       request is keepalive so it still completes on the server after the page leaves. */
+    var t=usd(total()),gone=false,tracked=false;
+    var waPlain='https://wa.me/'+NUM+'?text='+encodeURIComponent(fmt(C.waOrder,{p:pack,c:cw(n),t:t}));
+    function track(){if(tracked)return;tracked=true;try{window.__trk&&__trk('order',{pl:pack,k:n,a:total(),cu:'USD'})}catch(x){}try{window.gtag&&gtag('event','purchase_lead',{value:total(),currency:'USD'})}catch(x){}}
+    function goWa(u){if(gone)return;gone=true;clearTimeout(slow);track();$('owa').href=u;$('box').classList.add('done');window.scrollTo(0,0);setTimeout(function(){location.href=u},250)}
+    $('otx').innerHTML='Paket <b>'+pack+'</b> · '+cw(n)+' · <b>'+t+'</b><br>Ödeme linkinizi almanız için WhatsApp açılıyor…';
+    var slow=setTimeout(function(){$('oid').textContent='✓';goWa(waPlain)},2000);
+    post('send.php',{lang:C.lang,pack:C.plans[pack].key,conn:n,email:em,cc:cc,phone:tel,website:$('website').value},true)
       .then(function(r){return r.json().catch(function(){return {ok:false}})})
       .then(function(r){
         if(!r.ok)throw new Error(r.error||'x');
-        var t=usd(total());
         $('oid').textContent='#'+r.id;
-        $('otx').innerHTML='Paket <b>'+pack+'</b> · '+cw(n)+' · <b>'+t+'</b><br>Ödeme linkinizi almanız için WhatsApp açılıyor…';
-        $('owa').href='https://wa.me/'+NUM+'?text='+encodeURIComponent(fmt(C.waDone,{id:r.id,p:pack,c:cw(n),t:t}));
-        $('box').classList.add('done');setTimeout(function(){location.href=$('owa').href},1500);try{window.__trk&&__trk('order',{pl:pack,k:n,a:total(),cu:'USD'})}catch(x){}window.scrollTo(0,0);
-        try{window.gtag&&gtag('event','purchase_lead',{value:total(),currency:'USD'})}catch(x){}
+        goWa('https://wa.me/'+NUM+'?text='+encodeURIComponent(fmt(C.waDone,{id:r.id,p:pack,c:cw(n),t:t})));
       })
-      .catch(function(err){
-        ordered=false;$('go').disabled=false;$('gol').textContent=C.go;
-        var g=$('gerr');g.style.display='block';
-        g.innerHTML=(String(err.message)==='rate'?C.errRate:C.errGen)+' '+fmt(C.errWa,{u:'https://wa.me/'+NUM+'?text='+encodeURIComponent(fmt(C.waOrder,{p:pack,c:cw(n),t:usd(total())}))});
-      });
+      .catch(function(){$('oid').textContent='✓';goWa(waPlain)});
   });
 
   function chk(){
