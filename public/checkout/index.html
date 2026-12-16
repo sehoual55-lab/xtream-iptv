@@ -250,47 +250,47 @@ img,svg{max-width:100%}
 <div class="wrap">
   <aside class="lft" aria-label="Paketiniz">
     <div class="wall" id="wall" aria-hidden="true"></div>
-    <div><span class="yp">Paketiniz</span></div>
+    <div><span class="yp" data-t="yp">Paketiniz</span></div>
     <div class="p5card"><div class="p5in"><div class="packs" id="packs" role="radiogroup" aria-label="Paketiniz"></div>
     <div class="pn"><h1 id="pname">Gold</h1></div>
     <div class="du" id="pdur"></div>
-    <div class="cn"><div><b>Eş zamanlı bağlantı</b><small>Her ek bağlantı: %15 indirim</small></div><button type="button" id="mi" aria-label="−">−</button><em id="cnt">1</em><button type="button" id="pl" aria-label="+">+</button></div>
+    <div class="cn"><div><b data-t="connT">Eş zamanlı bağlantı</b><small data-t="connS">Her ek bağlantı: %15 indirim</small></div><button type="button" id="mi" aria-label="−">−</button><em id="cnt">1</em><button type="button" id="pl" aria-label="+">+</button></div>
     <div class="p5r" id="p5r" style="display:none"><s id="p5o"></s><em id="p5d"></em></div><div class="pr"><span class="c">$</span><span class="a" id="pa">49</span><span class="d" id="pd">.99</span></div>
-    <div class="pm">≈ <b id="pmo"></b> aylık · tek seferlik ödeme, taahhüt yok</div><div class="p5c"><small id="p5l"></small><div id="p5b"></div></div></div></div>
+    <div class="pm" data-t="pm">≈ <b id="pmo"></b> aylık · tek seferlik ödeme, taahhüt yok</div><div class="p5c"><small id="p5l"></small><div id="p5b"></div></div></div></div>
     <ul class="ft" id="feats"></ul>
   </aside>
 
   <main class="rgt">
     <div class="frm" id="box">
-      <a class="bk" href="/" onclick="if(document.referrer.indexOf(location.host)!=-1){history.back();return false}">‹ Paketlere dön</a>
+      <a class="bk" href="/" onclick="if(document.referrer.indexOf(location.host)!=-1){history.back();return false}" data-t="back">‹ Paketlere dön</a>
       <form id="f" novalidate>
-        <ol class="steps s1"><li class="s-done"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>Paket</span></li><li class="s-cur"><i>2</i><span>Bilgileriniz</span></li><li><i>3</i><span>WhatsApp</span></li></ol>
-        <h2>Siparişi tamamlayın</h2>
-        <p class="sub">E-posta ve WhatsApp numaranızı girin – IPTV erişiminizi birkaç dakika içinde gönderiyoruz.</p>
-        <a class="msum" href="#packs">Paket: <b id="msp">Gold</b> · <span id="msc"></span> · <b id="mst"></b><i>değiştir ↓</i></a>
+        <ol class="steps s1"><li class="s-done"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span data-t="st1">Paket</span></li><li class="s-cur"><i>2</i><span data-t="st2">Bilgileriniz</span></li><li><i>3</i><span data-t="st3">WhatsApp</span></li></ol>
+        <h2 data-t="h2">Siparişi tamamlayın</h2>
+        <p class="sub" data-t="sub">E-posta ve WhatsApp numaranızı girin – IPTV erişiminizi birkaç dakika içinde gönderiyoruz.</p>
+        <a class="msum" href="#packs" data-t="msum">Paket: <b id="msp">Gold</b> · <span id="msc"></span> · <b id="mst"></b><i>değiştir ↓</i></a>
         <div class="offer" id="offer"></div>
         <div class="wcard">
-          <div class="tk-h"><div><div class="wh">🎟️ IPTV biletiniz</div><p class="wp">Bilgileriniz · IPTV erişiminizi buraya gönderiyoruz.</p></div><span class="tk-admit">ADMIT 1</span></div>
-          <div class="fld" id="fe"><label for="em">E-posta</label><input class="in" id="em" type="email" autocomplete="email" placeholder="siz@ornek.com" required><div class="err">Lütfen geçerli bir e-posta girin.</div><div class="okm">✓ E-posta doğru</div></div>
-          <div class="fld" id="fp"><label for="tel">Telefon / WhatsApp</label><div class="ph"><select class="in" id="cc" aria-label="+"></select><input class="in" id="tel" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="532 123 45 67" required></div><div class="err">Lütfen WhatsApp numaranızı girin.</div><div class="okm">✓ Numara doğru</div></div>
+          <div class="tk-h"><div><div class="wh" data-t="wh">🎟️ IPTV biletiniz</div><p class="wp" data-t="wp">Bilgileriniz · IPTV erişiminizi buraya gönderiyoruz.</p></div><span class="tk-admit">ADMIT 1</span></div>
+          <div class="fld" id="fe"><label for="em" data-t="lEm">E-posta</label><input class="in" id="em" type="email" autocomplete="email" placeholder="siz@ornek.com" required><div class="err" data-t="eEm">Lütfen geçerli bir e-posta girin.</div><div class="okm" data-t="okEm">✓ E-posta doğru</div></div>
+          <div class="fld" id="fp"><label for="tel" data-t="lTel">Telefon / WhatsApp</label><div class="ph"><select class="in" id="cc" aria-label="+"></select><input class="in" id="tel" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="532 123 45 67" required></div><div class="err" data-t="eTel">Lütfen WhatsApp numaranızı girin.</div><div class="okm" data-t="okTel">✓ Numara doğru</div></div>
           <input class="hp" type="text" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="tk-perf" aria-hidden="true"></div><div class="wt tk-stub"><div><small>Paket</small><span id="wtp"></span></div><div class="tk-tot"><small>Toplam</small><b id="wtt"></b></div></div>
+          <div class="tk-perf" aria-hidden="true"></div><div class="wt tk-stub"><div><small data-t="sPack">Paket</small><span id="wtp"></span></div><div class="tk-tot"><small data-t="sTot">Toplam</small><b id="wtt"></b></div></div>
           <button class="go" id="go" type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span id="gol">Siparişi tamamla →</span></button>
           <div class="gerr" id="gerr"></div>
-          <div class="sec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Güvenli sipariş · WhatsApp ile teslimat</div>
+          <div class="sec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span data-t="sec">Güvenli sipariş · WhatsApp ile teslimat</span></div>
         </div>
-        <div class="pay">💳 Ödeme siparişten sonra WhatsApp üzerinden: <b>kart</b>, <b>Apple Pay</b>, <b>Google Pay</b> veya <b>banka havalesi</b></div>
-        <div class="trust tr1"><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><p><b>5 dk</b><span>aktivasyon</span></p></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="2.5" y="13" width="4.5" height="7" rx="2"/><rect x="17" y="13" width="4.5" height="7" rx="2"/></svg><p><b>24/7</b><span>destek</span></p></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><p><b>%99,9</b><span>kararlı sunucu</span></p></div></div>
-        <div class="rate"><span class="rp"><span class="rs">★★★★★</span><b>4.9/5</b><span class="rc">· 2.384 yorum</span></span></div>
-        <a class="wad w1" id="wad" href="https://wa.me/447412820613" target="_blank" rel="noopener"><span class="wi"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg></span><span class="wtx"><b>WhatsApp üzerinden sipariş vermek istiyorum</b><small>5 dakikadan kısa sürede yanıt · 7/24</small></span><span class="war"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-        <p class="pnote">Bilgileriniz yalnızca siparişinizi işlemek için kullanılır ve bu amaçla form gönderilmeden önce kaydedilebilir.</p>
+        <div class="pay" data-t="pay">💳 Ödeme siparişten sonra WhatsApp üzerinden: <b>kart</b>, <b>Apple Pay</b>, <b>Google Pay</b> veya <b>banka havalesi</b></div>
+        <div class="trust tr1"><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><p data-t="tr1"><b>5 dk</b><span>aktivasyon</span></p></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="2.5" y="13" width="4.5" height="7" rx="2"/><rect x="17" y="13" width="4.5" height="7" rx="2"/></svg><p data-t="tr2"><b>24/7</b><span>destek</span></p></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><p data-t="tr3"><b>%99,9</b><span>kararlı sunucu</span></p></div></div>
+        <div class="rate"><span class="rp"><span class="rs">★★★★★</span><b data-t="rb">4.9/5</b><span class="rc" data-t="rc">· 2.384 yorum</span></span></div>
+        <a class="wad w1" id="wad" href="https://wa.me/447412820613" target="_blank" rel="noopener"><span class="wi"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg></span><span class="wtx"><b data-t="wadB">WhatsApp üzerinden sipariş vermek istiyorum</b><small data-t="wadS">5 dakikadan kısa sürede yanıt · 7/24</small></span><span class="war"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <p class="pnote" data-t="pnote">Bilgileriniz yalnızca siparişinizi işlemek için kullanılır ve bu amaçla form gönderilmeden önce kaydedilebilir.</p>
       </form>
       <div class="ok" id="ok" role="status" aria-live="polite">
         <div class="ic">✓</div>
-        <h2>Siparişiniz için teşekkürler!</h2>
+        <h2 data-t="okH">Siparişiniz için teşekkürler!</h2>
         <div class="id" id="oid">#XT</div>
         <p id="otx"></p>
-        <a class="wa" id="owa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>WhatsApp’tan yazın</a>
+        <a class="wa" id="owa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span data-t="owaT">WhatsApp’tan yazın</span></a>
       </div>
     </div>
   </main>
@@ -298,6 +298,150 @@ img,svg{max-width:100%}
 <script>
 (function(){
   var C={"lang": "tr", "api": "https://m3u-iptv.store/xtream-api/", "plans": {"Bronze": {"key": "Bronze", "p": 39.99, "d": "12 ay", "b": "", "m": 12, "adult": false}, "Gold": {"key": "Gold", "p": 49.99, "d": "15 ay", "b": "+3 ay hediye", "m": 15, "adult": false}, "Platinum": {"key": "Platinum", "p": 59.99, "d": "15 ay", "b": "+3 ay hediye", "m": 15, "adult": true}, "Exclusive": {"key": "Exclusive", "p": 84.99, "d": "24 ay", "b": "", "m": 24, "adult": true}}, "alias": {"bronze": "Bronze", "pack bronze": "Bronze", "plan bronze": "Bronze", "paket bronze": "Bronze", "offre bronze": "Bronze", "formule bronze": "Bronze", "abonnement bronze": "Bronze", "package bronze": "Bronze", "plano bronze": "Bronze", "paquete bronze": "Bronze", "bronze plan": "Bronze", "bronze pack": "Bronze", "bronze paket": "Bronze", "bronze plano": "Bronze", "bronce": "Bronze", "pack bronce": "Bronze", "plan bronce": "Bronze", "paket bronce": "Bronze", "offre bronce": "Bronze", "formule bronce": "Bronze", "abonnement bronce": "Bronze", "package bronce": "Bronze", "plano bronce": "Bronze", "paquete bronce": "Bronze", "bronce plan": "Bronze", "bronce pack": "Bronze", "bronce paket": "Bronze", "bronce plano": "Bronze", "oro": "Gold", "pack oro": "Gold", "plan oro": "Gold", "paket oro": "Gold", "offre oro": "Gold", "formule oro": "Gold", "abonnement oro": "Gold", "package oro": "Gold", "plano oro": "Gold", "paquete oro": "Gold", "oro plan": "Gold", "oro pack": "Gold", "oro paket": "Gold", "oro plano": "Gold", "ouro": "Gold", "pack ouro": "Gold", "plan ouro": "Gold", "paket ouro": "Gold", "offre ouro": "Gold", "formule ouro": "Gold", "abonnement ouro": "Gold", "package ouro": "Gold", "plano ouro": "Gold", "paquete ouro": "Gold", "ouro plan": "Gold", "ouro pack": "Gold", "ouro paket": "Gold", "ouro plano": "Gold", "gold": "Gold", "pack gold": "Gold", "plan gold": "Gold", "paket gold": "Gold", "offre gold": "Gold", "formule gold": "Gold", "abonnement gold": "Gold", "package gold": "Gold", "plano gold": "Gold", "paquete gold": "Gold", "gold plan": "Gold", "gold pack": "Gold", "gold paket": "Gold", "gold plano": "Gold", "or": "Gold", "pack or": "Gold", "plan or": "Gold", "paket or": "Gold", "offre or": "Gold", "formule or": "Gold", "abonnement or": "Gold", "package or": "Gold", "plano or": "Gold", "paquete or": "Gold", "or plan": "Gold", "or pack": "Gold", "or paket": "Gold", "or plano": "Gold", "platinum": "Platinum", "pack platinum": "Platinum", "plan platinum": "Platinum", "paket platinum": "Platinum", "offre platinum": "Platinum", "formule platinum": "Platinum", "abonnement platinum": "Platinum", "package platinum": "Platinum", "plano platinum": "Platinum", "paquete platinum": "Platinum", "platinum plan": "Platinum", "platinum pack": "Platinum", "platinum paket": "Platinum", "platinum plano": "Platinum", "platino": "Platinum", "pack platino": "Platinum", "plan platino": "Platinum", "paket platino": "Platinum", "offre platino": "Platinum", "formule platino": "Platinum", "abonnement platino": "Platinum", "package platino": "Platinum", "plano platino": "Platinum", "paquete platino": "Platinum", "platino plan": "Platinum", "platino pack": "Platinum", "platino paket": "Platinum", "platino plano": "Platinum", "platinium": "Platinum", "pack platinium": "Platinum", "plan platinium": "Platinum", "paket platinium": "Platinum", "offre platinium": "Platinum", "formule platinium": "Platinum", "abonnement platinium": "Platinum", "package platinium": "Platinum", "plano platinium": "Platinum", "paquete platinium": "Platinum", "platinium plan": "Platinum", "platinium pack": "Platinum", "platinium paket": "Platinum", "platinium plano": "Platinum", "platin": "Platinum", "pack platin": "Platinum", "plan platin": "Platinum", "paket platin": "Platinum", "offre platin": "Platinum", "formule platin": "Platinum", "abonnement platin": "Platinum", "package platin": "Platinum", "plano platin": "Platinum", "paquete platin": "Platinum", "platin plan": "Platinum", "platin pack": "Platinum", "platin paket": "Platinum", "platin plano": "Platinum", "platine": "Platinum", "pack platine": "Platinum", "plan platine": "Platinum", "paket platine": "Platinum", "offre platine": "Platinum", "formule platine": "Platinum", "abonnement platine": "Platinum", "package platine": "Platinum", "plano platine": "Platinum", "paquete platine": "Platinum", "platine plan": "Platinum", "platine pack": "Platinum", "platine paket": "Platinum", "platine plano": "Platinum", "exclusiv": "Exclusive", "pack exclusiv": "Exclusive", "plan exclusiv": "Exclusive", "paket exclusiv": "Exclusive", "offre exclusiv": "Exclusive", "formule exclusiv": "Exclusive", "abonnement exclusiv": "Exclusive", "package exclusiv": "Exclusive", "plano exclusiv": "Exclusive", "paquete exclusiv": "Exclusive", "exclusiv plan": "Exclusive", "exclusiv pack": "Exclusive", "exclusiv paket": "Exclusive", "exclusiv plano": "Exclusive", "exklusiv": "Exclusive", "pack exklusiv": "Exclusive", "plan exklusiv": "Exclusive", "paket exklusiv": "Exclusive", "offre exklusiv": "Exclusive", "formule exklusiv": "Exclusive", "abonnement exklusiv": "Exclusive", "package exklusiv": "Exclusive", "plano exklusiv": "Exclusive", "paquete exklusiv": "Exclusive", "exklusiv plan": "Exclusive", "exklusiv pack": "Exclusive", "exklusiv paket": "Exclusive", "exklusiv plano": "Exclusive", "exclusif": "Exclusive", "pack exclusif": "Exclusive", "plan exclusif": "Exclusive", "paket exclusif": "Exclusive", "offre exclusif": "Exclusive", "formule exclusif": "Exclusive", "abonnement exclusif": "Exclusive", "package exclusif": "Exclusive", "plano exclusif": "Exclusive", "paquete exclusif": "Exclusive", "exclusif plan": "Exclusive", "exclusif pack": "Exclusive", "exclusif paket": "Exclusive", "exclusif plano": "Exclusive", "exclusivo": "Exclusive", "pack exclusivo": "Exclusive", "plan exclusivo": "Exclusive", "paket exclusivo": "Exclusive", "offre exclusivo": "Exclusive", "formule exclusivo": "Exclusive", "abonnement exclusivo": "Exclusive", "package exclusivo": "Exclusive", "plano exclusivo": "Exclusive", "paquete exclusivo": "Exclusive", "exclusivo plan": "Exclusive", "exclusivo pack": "Exclusive", "exclusivo paket": "Exclusive", "exclusivo plano": "Exclusive", "exclusive": "Exclusive", "pack exclusive": "Exclusive", "plan exclusive": "Exclusive", "paket exclusive": "Exclusive", "offre exclusive": "Exclusive", "formule exclusive": "Exclusive", "abonnement exclusive": "Exclusive", "package exclusive": "Exclusive", "plano exclusive": "Exclusive", "paquete exclusive": "Exclusive", "exclusive plan": "Exclusive", "exclusive pack": "Exclusive", "exclusive paket": "Exclusive", "exclusive plano": "Exclusive"}, "feats": ["25.000+ TV kanalı", "100.000+ film ve dizi", "4K, FHD, HD kalite", "Tüm cihazlarla uyumlu", "TV rehberi (EPG) dahil", "%100 kararlı sunucular", "7/24 destek", "Anında teslimat"], "adult": "Yetişkin kanalları 18+", "conn1": "bağlantı", "connN": "bağlantı", "offerB": "Kampanya: <b>{b}</b> dahil", "offerBig": "En uzun paket: <b>24 ay</b> IPTV, yetişkin kanalları dahil", "offerBr": "İpucu: <b>Gold</b> = sadece $10 fazlasına 15 ay", "save": " · <b>{s}</b> tasarruf", "sending": "Gönderiliyor…", "go": "Siparişi tamamla →", "waOrder": "Merhaba, {p} paketini istiyorum ({c}) – {t}.", "waDone": "Merhaba, siparişimi verdim (#{id}): {p} paketi, {c} – {t}. Ödeme linkini gönderebilir misiniz?", "errRate": "Çok fazla deneme – lütfen birkaç dakika bekleyin.", "errGen": "Bir hata oluştu.", "errWa": "Bize <a href=\"{u}\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> üzerinden de yazabilirsiniz.", "pop": ["TR", "DE", "NL", "BE", "FR", "AT", "CH", "GB", "US", "AZ", "CY", "SE", "DK", "MA"], "dflt": "TR", "codes": "AC247 AD376 AE971 AF93 AG1 AI1 AL355 AM374 AO244 AR54 AS1 AT43 AU61 AW297 AX358 AZ994 BA387 BB1 BD880 BE32 BF226 BG359 BH973 BI257 BJ229 BL590 BM1 BN673 BO591 BQ599 BR55 BS1 BT975 BW267 BY375 BZ501 CA1 CC61 CD243 CF236 CG242 CH41 CI225 CK682 CL56 CM237 CN86 CO57 CR506 CU53 CV238 CW599 CX61 CY357 CZ420 DE49 DJ253 DK45 DM1 DO1 DZ213 EC593 EE372 EG20 EH212 ER291 ES34 ET251 FI358 FJ679 FK500 FM691 FO298 FR33 GA241 GB44 GD1 GE995 GF594 GG44 GH233 GI350 GL299 GM220 GN224 GP590 GQ240 GR30 GT502 GU1 GW245 GY592 HK852 HN504 HR385 HT509 HU36 ID62 IE353 IL972 IM44 IN91 IO246 IQ964 IR98 IS354 IT39 JE44 JM1 JO962 JP81 KE254 KG996 KH855 KI686 KM269 KN1 KP850 KR82 KW965 KY1 KZ7 LA856 LB961 LC1 LI423 LK94 LR231 LS266 LT370 LU352 LV371 LY218 MA212 MC377 MD373 ME382 MF590 MG261 MH692 MK389 ML223 MM95 MN976 MO853 MP1 MQ596 MR222 MS1 MT356 MU230 MV960 MW265 MX52 MY60 MZ258 NA264 NC687 NE227 NF672 NG234 NI505 NL31 NO47 NP977 NR674 NU683 NZ64 OM968 PA507 PE51 PF689 PG675 PH63 PK92 PL48 PM508 PR1 PS970 PT351 PW680 PY595 QA974 RE262 RO40 RS381 RU7 RW250 SA966 SB677 SC248 SD249 SE46 SG65 SH290 SI386 SJ47 SK421 SL232 SM378 SN221 SO252 SR597 SS211 ST239 SV503 SX1 SY963 SZ268 TA290 TC1 TD235 TG228 TH66 TJ992 TK690 TL670 TM993 TN216 TO676 TR90 TT1 TV688 TW886 TZ255 UA380 UG256 US1 UY598 UZ998 VA39 VC1 VE58 VG1 VI1 VN84 VU678 WF681 WS685 XK383 YE967 YT262 ZA27 ZM260 ZW263", "gold": "Gold"};
+  /* 2026-12-16: checkout in the visitor's site language (tr root, /fr /en /de /es /nl).
+     Order: ?lang= → the site page they came from (/fr/… → fr, other page of this site → tr) → "lang" cookie of the
+     language switcher → browser language → tr. The Turkish text below in the page is the default. */
+  var LS=['tr','fr','en','de','es','nl'];
+  function okL(l){return LS.indexOf(l)>-1}
+  function pickLang(){
+    var q='';try{q=String(new URLSearchParams(location.search).get('lang')||'').slice(0,2).toLowerCase()}catch(e){}
+    if(okL(q))return q;
+    var rp=null;
+    try{var ru=new URL(document.referrer);if(ru.host.replace(/^www\./,'')===location.host.replace(/^www\./,'')&&!/^\/checkout\b/.test(ru.pathname))rp=ru.pathname}catch(e){}
+    if(rp!==null){var m=rp.match(/^\/([a-z]{2})(?=\/|$)/);if(m&&okL(m[1]))return m[1]}
+    var ck=(document.cookie.match(/(?:^|;\s*)lang=([a-z]{2})\b/)||[])[1];
+    if(okL(ck))return ck;
+    if(rp!==null)return 'tr';
+    var nv=String(navigator.language||'').slice(0,2).toLowerCase();
+    return okL(nv)?nv:'tr';
+  }
+  var LG=pickLang();
+  var I18N={
+    fr:{ui:{title:'Finaliser la commande – Xtream IPTV',yp:'Votre offre',connT:'Connexions simultanées',connS:'Chaque connexion en plus : -15 %',
+        pm:'≈ <b id="pmo"></b> par mois · paiement unique, sans engagement',back:'‹ Retour aux offres',st1:'Offre',st2:'Coordonnées',st3:'WhatsApp',
+        h2:'Finaliser la commande',sub:'Entrez votre e-mail et votre numéro WhatsApp – nous vous envoyons votre accès IPTV en quelques minutes.',
+        msum:'Offre : <b id="msp">Gold</b> · <span id="msc"></span> · <b id="mst"></b><i>modifier ↓</i>',wh:'🎟️ Votre billet IPTV',
+        wp:'Vos coordonnées · C’est ici que nous envoyons votre accès IPTV.',lEm:'E-mail',eEm:'Veuillez entrer une adresse e-mail valide.',okEm:'✓ E-mail correct',
+        lTel:'Téléphone / WhatsApp',eTel:'Veuillez entrer votre numéro WhatsApp.',okTel:'✓ Numéro correct',sPack:'Offre',sTot:'Total',
+        sec:'Commande sécurisée · Livraison par WhatsApp',pay:'💳 Paiement après la commande via WhatsApp – par <b>carte</b>, <b>Apple Pay</b>, <b>Google Pay</b> ou <b>virement bancaire</b>',
+        tr1:'<b>5 min</b><span>activation</span>',tr2:'<b>24/7</b><span>support</span>',tr3:'<b>99,9 %</b><span>serveurs stables</span>',rb:'4,9/5',rc:'· 2 384 avis',
+        wadB:'Je préfère commander sur WhatsApp',wadS:'Réponse en moins de 5 minutes · 24/7',
+        pnote:'Vos données sont utilisées uniquement pour traiter votre commande et peuvent être enregistrées à cette fin avant l’envoi du formulaire.',
+        okH:'Merci pour votre commande !',owaT:'Nous écrire sur WhatsApp'},
+      ph:{em:'vous@exemple.fr',tel:'6 12 34 56 78'},
+      d:{Bronze:'12 mois',Gold:'15 mois',Platinum:'15 mois',Exclusive:'24 mois'},b:'+3 mois offerts',
+      otx:'Offre <b>{p}</b> · {c} · <b>{t}</b><br>WhatsApp s’ouvre pour vous envoyer votre lien de paiement…',
+      c:{feats:['25 000+ chaînes TV','100 000+ films et séries','Qualité 4K, FHD, HD','Compatible tous appareils','Guide TV (EPG) inclus','Serveurs 100 % stables','Support 24/7','Livraison instantanée'],
+        adult:'Chaînes adultes 18+',conn1:'connexion',connN:'connexions',offerB:'Offre : <b>{b}</b> déjà inclus',
+        offerBig:'La plus longue durée : <b>24 mois</b> d’IPTV avec chaînes adultes incluses',offerBr:'Astuce : <b>Gold</b> = 15 mois pour seulement $10 de plus',
+        save:' · vous économisez <b>{s}</b>',sending:'Envoi en cours…',go:'Valider ma commande →',
+        waOrder:'Bonjour, je souhaite l’offre {p} ({c}) – {t}.',waDone:'Bonjour, je viens de commander (#{id}) : offre {p}, {c} – {t}. Pouvez-vous m’envoyer le lien de paiement ?',
+        errRate:'Trop de tentatives – merci de patienter quelques minutes.',errGen:'Une erreur est survenue.',
+        errWa:'Vous pouvez aussi nous écrire sur <a href="{u}" target="_blank" rel="noopener">WhatsApp</a>.',
+        pop:['FR','BE','CH','LU','CA','MA','DZ','TN','SN','CI','DE','GB','US','ES'],dflt:'FR'}},
+    en:{ui:{title:'Complete your order – Xtream IPTV',yp:'Your plan',connT:'Simultaneous connections',connS:'Each extra connection: 15% off',
+        pm:'≈ <b id="pmo"></b> per month · one-time payment, no contract',back:'‹ Back to plans',st1:'Plan',st2:'Your details',st3:'WhatsApp',
+        h2:'Complete your order',sub:'Enter your e-mail and WhatsApp number – we send your IPTV access within minutes.',
+        msum:'Plan: <b id="msp">Gold</b> · <span id="msc"></span> · <b id="mst"></b><i>change ↓</i>',wh:'🎟️ Your IPTV ticket',
+        wp:'Your details · this is where we send your IPTV access.',lEm:'E-mail',eEm:'Please enter a valid e-mail address.',okEm:'✓ E-mail looks good',
+        lTel:'Phone / WhatsApp',eTel:'Please enter your WhatsApp number.',okTel:'✓ Number looks good',sPack:'Plan',sTot:'Total',
+        sec:'Secure order · Delivery via WhatsApp',pay:'💳 Payment after ordering via WhatsApp – by <b>card</b>, <b>Apple Pay</b>, <b>Google Pay</b> or <b>bank transfer</b>',
+        tr1:'<b>5 min</b><span>activation</span>',tr2:'<b>24/7</b><span>support</span>',tr3:'<b>99.9%</b><span>stable servers</span>',rb:'4.9/5',rc:'· 2,384 reviews',
+        wadB:'I’d rather order on WhatsApp',wadS:'Reply in under 5 minutes · 24/7',
+        pnote:'Your details are only used to process your order and may be saved for this purpose before the form is sent.',
+        okH:'Thank you for your order!',owaT:'Message us on WhatsApp'},
+      ph:{em:'you@example.com',tel:'7400 123456'},
+      d:{Bronze:'12 months',Gold:'15 months',Platinum:'15 months',Exclusive:'24 months'},b:'+3 months free',
+      otx:'Plan <b>{p}</b> · {c} · <b>{t}</b><br>Opening WhatsApp to send you your payment link…',
+      c:{feats:['25,000+ TV channels','100,000+ movies and series','4K, FHD, HD quality','Works on all devices','TV guide (EPG) included','100% stable servers','24/7 support','Instant delivery'],
+        adult:'Adult channels 18+',conn1:'connection',connN:'connections',offerB:'Offer: <b>{b}</b> included',
+        offerBig:'Longest plan: <b>24 months</b> of IPTV with adult channels included',offerBr:'Tip: <b>Gold</b> = 15 months for just $10 more',
+        save:' · you save <b>{s}</b>',sending:'Sending…',go:'Complete order →',
+        waOrder:'Hello, I would like the {p} plan ({c}) – {t}.',waDone:'Hello, I just placed my order (#{id}): {p} plan, {c} – {t}. Could you send me the payment link?',
+        errRate:'Too many attempts – please wait a few minutes.',errGen:'Something went wrong.',
+        errWa:'You can also message us on <a href="{u}" target="_blank" rel="noopener">WhatsApp</a>.',
+        pop:['GB','IE','US','CA','AU','NL','DE','FR','BE','TR','AE','ZA','IN','NG'],dflt:'GB'}},
+    de:{ui:{title:'Bestellung abschließen – Xtream IPTV',yp:'Ihr Paket',connT:'Gleichzeitige Verbindungen',connS:'Jede weitere Verbindung: 15 % Rabatt',
+        pm:'≈ <b id="pmo"></b> pro Monat · einmalige Zahlung, ohne Vertrag',back:'‹ Zurück zu den Paketen',st1:'Paket',st2:'Ihre Daten',st3:'WhatsApp',
+        h2:'Bestellung abschließen',sub:'Geben Sie Ihre E-Mail und Ihre WhatsApp-Nummer ein – wir senden Ihnen Ihren IPTV-Zugang in wenigen Minuten.',
+        msum:'Paket: <b id="msp">Gold</b> · <span id="msc"></span> · <b id="mst"></b><i>ändern ↓</i>',wh:'🎟️ Ihr IPTV-Ticket',
+        wp:'Ihre Daten · hierhin senden wir Ihren IPTV-Zugang.',lEm:'E-Mail',eEm:'Bitte geben Sie eine gültige E-Mail-Adresse ein.',okEm:'✓ E-Mail korrekt',
+        lTel:'Telefon / WhatsApp',eTel:'Bitte geben Sie Ihre WhatsApp-Nummer ein.',okTel:'✓ Nummer korrekt',sPack:'Paket',sTot:'Gesamt',
+        sec:'Sichere Bestellung · Lieferung per WhatsApp',pay:'💳 Zahlung nach der Bestellung über WhatsApp – per <b>Karte</b>, <b>Apple Pay</b>, <b>Google Pay</b> oder <b>Banküberweisung</b>',
+        tr1:'<b>5 Min.</b><span>Aktivierung</span>',tr2:'<b>24/7</b><span>Support</span>',tr3:'<b>99,9 %</b><span>stabile Server</span>',rb:'4,9/5',rc:'· 2.384 Bewertungen',
+        wadB:'Ich bestelle lieber per WhatsApp',wadS:'Antwort in unter 5 Minuten · 24/7',
+        pnote:'Ihre Daten werden nur zur Bearbeitung Ihrer Bestellung verwendet und können zu diesem Zweck schon vor dem Absenden gespeichert werden.',
+        okH:'Danke für Ihre Bestellung!',owaT:'Auf WhatsApp schreiben'},
+      ph:{em:'sie@beispiel.de',tel:'151 23456789'},
+      d:{Bronze:'12 Monate',Gold:'15 Monate',Platinum:'15 Monate',Exclusive:'24 Monate'},b:'+3 Monate gratis',
+      otx:'Paket <b>{p}</b> · {c} · <b>{t}</b><br>WhatsApp wird geöffnet, damit Sie Ihren Zahlungslink erhalten…',
+      c:{feats:['25.000+ TV-Sender','100.000+ Filme und Serien','4K-, FHD-, HD-Qualität','Für alle Geräte','TV-Programm (EPG) inklusive','100 % stabile Server','Support rund um die Uhr','Sofortige Lieferung'],
+        adult:'Erwachsenenkanäle 18+',conn1:'Verbindung',connN:'Verbindungen',offerB:'Angebot: <b>{b}</b> inklusive',
+        offerBig:'Längste Laufzeit: <b>24 Monate</b> IPTV inkl. Erwachsenenkanälen',offerBr:'Tipp: <b>Gold</b> = 15 Monate für nur $10 mehr',
+        save:' · Sie sparen <b>{s}</b>',sending:'Wird gesendet…',go:'Bestellung abschließen →',
+        waOrder:'Hallo, ich möchte {p} bestellen ({c}) – {t}.',waDone:'Hallo, ich habe gerade bestellt (#{id}): {p}, {c} – {t}. Können Sie mir den Zahlungslink schicken?',
+        errRate:'Zu viele Versuche – bitte warten Sie ein paar Minuten.',errGen:'Es ist ein Fehler aufgetreten.',
+        errWa:'Sie können uns auch über <a href="{u}" target="_blank" rel="noopener">WhatsApp</a> schreiben.',
+        pop:['DE','AT','CH','LU','NL','BE','FR','TR','GB','US','PL','IT','ES','DK'],dflt:'DE'}},
+    es:{ui:{title:'Finalizar pedido – Xtream IPTV',yp:'Tu plan',connT:'Conexiones simultáneas',connS:'Cada conexión extra: -15 %',
+        pm:'≈ <b id="pmo"></b> al mes · pago único, sin permanencia',back:'‹ Volver a los planes',st1:'Plan',st2:'Tus datos',st3:'WhatsApp',
+        h2:'Finaliza tu pedido',sub:'Introduce tu e-mail y tu número de WhatsApp: te enviamos tu acceso IPTV en pocos minutos.',
+        msum:'Plan: <b id="msp">Gold</b> · <span id="msc"></span> · <b id="mst"></b><i>cambiar ↓</i>',wh:'🎟️ Tu entrada IPTV',
+        wp:'Tus datos · aquí te enviamos tu acceso IPTV.',lEm:'E-mail',eEm:'Introduce un e-mail válido.',okEm:'✓ E-mail correcto',
+        lTel:'Teléfono / WhatsApp',eTel:'Introduce tu número de WhatsApp.',okTel:'✓ Número correcto',sPack:'Plan',sTot:'Total',
+        sec:'Pedido seguro · Entrega por WhatsApp',pay:'💳 Pago después del pedido por WhatsApp: con <b>tarjeta</b>, <b>Apple Pay</b>, <b>Google Pay</b> o <b>transferencia bancaria</b>',
+        tr1:'<b>5 min</b><span>activación</span>',tr2:'<b>24/7</b><span>soporte</span>',tr3:'<b>99,9 %</b><span>servidores estables</span>',rb:'4,9/5',rc:'· 2.384 opiniones',
+        wadB:'Prefiero pedir por WhatsApp',wadS:'Respuesta en menos de 5 minutos · 24/7',
+        pnote:'Tus datos solo se usan para tramitar tu pedido y pueden guardarse con este fin antes de enviar el formulario.',
+        okH:'¡Gracias por tu pedido!',owaT:'Escríbenos por WhatsApp'},
+      ph:{em:'tu@ejemplo.com',tel:'612 34 56 78'},
+      d:{Bronze:'12 meses',Gold:'15 meses',Platinum:'15 meses',Exclusive:'24 meses'},b:'+3 meses gratis',
+      otx:'Plan <b>{p}</b> · {c} · <b>{t}</b><br>Abriendo WhatsApp para enviarte tu enlace de pago…',
+      c:{feats:['25.000+ canales de TV','100.000+ películas y series','Calidad 4K, FHD, HD','Compatible con todos los dispositivos','Guía de TV (EPG) incluida','Servidores 100 % estables','Soporte 24/7','Entrega inmediata'],
+        adult:'Canales para adultos 18+',conn1:'conexión',connN:'conexiones',offerB:'Oferta: <b>{b}</b> incluidos',
+        offerBig:'El plan más largo: <b>24 meses</b> de IPTV con canales para adultos',offerBr:'Consejo: <b>Gold</b> = 15 meses por solo $10 más',
+        save:' · ahorras <b>{s}</b>',sending:'Enviando…',go:'Finalizar pedido →',
+        waOrder:'Hola, quiero el plan {p} ({c}) – {t}.',waDone:'Hola, acabo de hacer mi pedido (#{id}): plan {p}, {c} – {t}. ¿Me envías el enlace de pago?',
+        errRate:'Demasiados intentos: espera unos minutos.',errGen:'Se ha producido un error.',
+        errWa:'También puedes escribirnos por <a href="{u}" target="_blank" rel="noopener">WhatsApp</a>.',
+        pop:['ES','MX','AR','CO','CL','PE','VE','EC','US','FR','DE','GB','MA','TR'],dflt:'ES'}},
+    nl:{ui:{title:'Bestelling afronden – Xtream IPTV',yp:'Jouw pakket',connT:'Gelijktijdige verbindingen',connS:'Elke extra verbinding: 15% korting',
+        pm:'≈ <b id="pmo"></b> per maand · eenmalige betaling, geen abonnement',back:'‹ Terug naar de pakketten',st1:'Pakket',st2:'Jouw gegevens',st3:'WhatsApp',
+        h2:'Rond je bestelling af',sub:'Vul je e-mail en WhatsApp-nummer in – we sturen je IPTV-toegang binnen enkele minuten.',
+        msum:'Pakket: <b id="msp">Gold</b> · <span id="msc"></span> · <b id="mst"></b><i>wijzigen ↓</i>',wh:'🎟️ Jouw IPTV-ticket',
+        wp:'Jouw gegevens · hier sturen we je IPTV-toegang naartoe.',lEm:'E-mail',eEm:'Vul een geldig e-mailadres in.',okEm:'✓ E-mail klopt',
+        lTel:'Telefoon / WhatsApp',eTel:'Vul je WhatsApp-nummer in.',okTel:'✓ Nummer klopt',sPack:'Pakket',sTot:'Totaal',
+        sec:'Veilig bestellen · Levering via WhatsApp',pay:'💳 Betaling na de bestelling via WhatsApp – met <b>kaart</b>, <b>Apple Pay</b>, <b>Google Pay</b> of <b>bankoverschrijving</b>',
+        tr1:'<b>5 min</b><span>activatie</span>',tr2:'<b>24/7</b><span>support</span>',tr3:'<b>99,9%</b><span>stabiele servers</span>',rb:'4,9/5',rc:'· 2.384 reviews',
+        wadB:'Ik bestel liever via WhatsApp',wadS:'Antwoord binnen 5 minuten · 24/7',
+        pnote:'Je gegevens worden alleen gebruikt om je bestelling te verwerken en kunnen hiervoor al vóór het verzenden worden opgeslagen.',
+        okH:'Bedankt voor je bestelling!',owaT:'Stuur ons een WhatsApp'},
+      ph:{em:'jij@voorbeeld.nl',tel:'6 12345678'},
+      d:{Bronze:'12 maanden',Gold:'15 maanden',Platinum:'15 maanden',Exclusive:'24 maanden'},b:'+3 maanden gratis',
+      otx:'Pakket <b>{p}</b> · {c} · <b>{t}</b><br>WhatsApp wordt geopend om je betaallink te sturen…',
+      c:{feats:['25.000+ tv-zenders','100.000+ films en series','4K-, FHD-, HD-kwaliteit','Werkt op alle apparaten','Tv-gids (EPG) inbegrepen','100% stabiele servers','24/7 support','Directe levering'],
+        adult:'Volwassenenzenders 18+',conn1:'verbinding',connN:'verbindingen',offerB:'Actie: <b>{b}</b> inbegrepen',
+        offerBig:'Langste looptijd: <b>24 maanden</b> IPTV inclusief volwassenenzenders',offerBr:'Tip: <b>Gold</b> = 15 maanden voor maar $10 meer',
+        save:' · je bespaart <b>{s}</b>',sending:'Bezig met verzenden…',go:'Bestelling afronden →',
+        waOrder:'Hallo, ik wil het {p}-pakket ({c}) – {t}.',waDone:'Hallo, ik heb net besteld (#{id}): {p}-pakket, {c} – {t}. Kun je me de betaallink sturen?',
+        errRate:'Te veel pogingen – wacht een paar minuten.',errGen:'Er is iets misgegaan.',
+        errWa:'Je kunt ons ook via <a href="{u}" target="_blank" rel="noopener">WhatsApp</a> bereiken.',
+        pop:['NL','BE','SR','CW','AW','DE','FR','GB','TR','MA','US','ES','CH','AT'],dflt:'NL'}}
+  };
+  C.otx='Paket <b>{p}</b> · {c} · <b>{t}</b><br>Ödeme linkinizi almanız için WhatsApp açılıyor…';
+  C.lang=LG;document.documentElement.lang=LG;
+  var TX=I18N[LG];
+  if(TX){
+    for(var ck2 in TX.c)C[ck2]=TX.c[ck2];
+    C.otx=TX.otx;
+    for(var pk in C.plans){var pp=C.plans[pk];if(TX.d[pp.key])pp.d=TX.d[pp.key];if(pp.b)pp.b=TX.b}
+    [].forEach.call(document.querySelectorAll('[data-t]'),function(el){var v=TX.ui[el.getAttribute('data-t')];if(v!=null)el.innerHTML=v});
+    document.title=TX.ui.title;
+    [].forEach.call(document.querySelectorAll('[aria-label="Paketiniz"]'),function(el){el.setAttribute('aria-label',TX.ui.yp)});
+    document.getElementById('em').placeholder=TX.ph.em;document.getElementById('tel').placeholder=TX.ph.tel;
+    document.getElementById('gol').textContent=C.go;
+  }
+  var bkA=document.querySelector('a.bk');if(bkA&&LG!=='tr')bkA.setAttribute('href','/'+LG+'/preise');
   var NUM='447412820613',MAX=5;
   var POSTERS=['/cetKHC0wHV7xtwJmC1azDqB7jH8.jpg','/ipDrSOeDbJIUSf4XwpyV8BxzTQq.jpg','/lT39E4l7DnCzw5ctrciDxq903qc.jpg','/oKgMCvf2EOIlOYOCHv0KJQXSZT4.jpg','/t8S6AEzYgtGWLLm3AoM1p1GGkSG.jpg','/1ob7dZ1rvAgHOpVJGjJ2voibOp.jpg','/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg','/w7c49Qgp3TAUC4hlo0mtgRpLOGG.jpg','/shb3OmIQACcqhRvIcXuba26cP0l.jpg','/xRieId2D3sqKeyhfwO7iJzjbojb.jpg'];
   var CHK='<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -330,7 +474,7 @@ img,svg{max-width:100%}
     $('wad').href='https://wa.me/'+NUM+'?text='+encodeURIComponent(fmt(C.waOrder,{p:pack,c:cw(n),t:usd(t)}));
     var f=C.feats.slice();if(P.adult)f.splice(3,0,C.adult);
     $('feats').innerHTML=f.map(function(x){return '<li>'+CHK+x+'</li>'}).join('');
-    try{history.replaceState(null,'','?plan='+encodeURIComponent(pack)+'&n='+n)}catch(e){}
+    try{history.replaceState(null,'','?plan='+encodeURIComponent(pack)+'&n='+n+'&lang='+LG)}catch(e){}
   }
   render();
 
@@ -345,23 +489,30 @@ img,svg{max-width:100%}
     var okE=RE.test(em),okP=tel.length>=6&&(cc+tel).length<=15;
     bad('fe',!okE);bad('fp',!okP);if(!okE||!okP)return;
     ordered=true;$('go').disabled=true;$('gol').textContent=C.sending;$('gerr').style.display='none';
-    /* auto-WhatsApp: the client always lands in WhatsApp. With the order number when the
-       server answers fast, otherwise (slow/failed reply) with the plan details. The order
-       request is keepalive so it still completes on the server after the page leaves. */
-    var t=usd(total()),gone=false,tracked=false;
+    /* 2026-12-16: the order is sent to send.php first (it e-mails the owner). WhatsApp opens only after an
+       ok answer with the order number; on any error the button comes back with an error box and a WhatsApp link. */
+    var t=usd(total()),tracked=false;
     var waPlain='https://wa.me/'+NUM+'?text='+encodeURIComponent(fmt(C.waOrder,{p:pack,c:cw(n),t:t}));
     function track(){if(tracked)return;tracked=true;try{window.__trk&&__trk('order',{pl:pack,k:n,a:total(),cu:'USD'})}catch(x){}try{window.gtag&&gtag('event','purchase_lead',{value:total(),currency:'USD'})}catch(x){}}
-    function goWa(u){if(gone)return;gone=true;clearTimeout(slow);track();$('owa').href=u;$('box').classList.add('done');window.scrollTo(0,0);setTimeout(function(){location.href=u},250)}
-    $('otx').innerHTML='Paket <b>'+pack+'</b> · '+cw(n)+' · <b>'+t+'</b><br>Ödeme linkinizi almanız için WhatsApp açılıyor…';
-    var slow=setTimeout(function(){$('oid').textContent='✓';goWa(waPlain)},2000);
-    post('send.php',{lang:C.lang,pack:C.plans[pack].key,conn:n,email:em,cc:cc,phone:tel,website:$('website').value},true)
+    function fail(err){
+      ordered=false;$('go').disabled=false;$('gol').textContent=C.go;
+      var g=$('gerr');g.style.display='block';
+      g.innerHTML=(String(err&&err.message)==='rate'?C.errRate:C.errGen)+' '+fmt(C.errWa,{u:waPlain});
+    }
+    var ctl=null,tmo=null;try{ctl=new AbortController();tmo=setTimeout(function(){ctl.abort()},25000)}catch(x){}
+    fetch(C.api+'send.php',{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({lang:C.lang,pack:C.plans[pack].key,conn:n,email:em,cc:cc,phone:tel,website:$('website').value}),signal:ctl?ctl.signal:undefined})
       .then(function(r){return r.json().catch(function(){return {ok:false}})})
       .then(function(r){
-        if(!r.ok)throw new Error(r.error||'x');
+        clearTimeout(tmo);
+        if(!r||!r.ok||!r.id)throw new Error((r&&r.error)||'x');
+        track();
+        var u='https://wa.me/'+NUM+'?text='+encodeURIComponent(fmt(C.waDone,{id:r.id,p:pack,c:cw(n),t:t}));
         $('oid').textContent='#'+r.id;
-        goWa('https://wa.me/'+NUM+'?text='+encodeURIComponent(fmt(C.waDone,{id:r.id,p:pack,c:cw(n),t:t})));
+        $('otx').innerHTML=fmt(C.otx,{p:pack,c:cw(n),t:t});
+        $('owa').href=u;$('box').classList.add('done');window.scrollTo(0,0);
+        setTimeout(function(){location.href=u},1200);
       })
-      .catch(function(){$('oid').textContent='✓';goWa(waPlain)});
+      .catch(function(err){clearTimeout(tmo);fail(err)});
   });
 
   function chk(){

@@ -159,7 +159,10 @@
   var CK = window.CHECKOUT_URL || "/checkout/index.html";
   var KEYS = [[/excl/i, "Exclusive"], [/plat/i, "Platinum"], [/gold|\bor\b/i, "Gold"], [/bronz/i, "Bronze"]];
   function packKey(s) { s = String(s || ""); for (var i = 0; i < KEYS.length; i++) if (KEYS[i][0].test(s)) return KEYS[i][1]; return ""; }
-  function go2(pack, n) { try { window.__trk && window.__trk("offer", { pl: pack || "Gold", k: n || 1 }); } catch (x) {} location.href = CK + "?pack=" + encodeURIComponent(pack || "Gold") + "&n=" + (n || 1); }
+  function go2(pack, n) { try { window.__trk && window.__trk("offer", { pl: pack || "Gold", k: n || 1 }); } catch (x) {} location.href = CK + "?pack=" + encodeURIComponent(pack || "Gold") + "&n=" + (n || 1) + "&lang=" + pageLang(); }
+  /* 2026-12-16: the checkout opens in the language of the page (/fr/… → fr, else <html lang>, else tr) */
+  function pageLang() { var m = location.pathname.match(/^\/(fr|en|de|es|nl)(?=\/|$)/); if (m) return m[1];
+    var l = lang(); return /^(tr|fr|en|de|es|nl)$/.test(l) ? l : "tr"; }
 
   window.addEventListener("click", function (e) {
     var t = e.target && e.target.closest ? e.target.closest("a,button,[role=button],input[type=submit]") : null;
