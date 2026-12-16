@@ -475,9 +475,6 @@ r.addEventListener('click',function(e){
  t.forEach(function(x){if(!x)return;C.forEach(function(c){x.classList.toggle(c,on)});
    var cs=getComputedStyle(x);if(x!==b&&cs.maxHeight&&cs.maxHeight!=='none'||x.style.maxHeight){x.style.maxHeight=on?'none':''}});
  b.setAttribute('aria-expanded',on?'true':'false');});});})();</script><script id="sp-wa-click">(function(){var U="https://m3u-iptv.store/xtream-api/wa-click.php";document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#wad");if(!a)return;var t="";try{t=new URL(a.href).searchParams.get("text")||""}catch(x){}var d=JSON.stringify({text:t,page:location.href});try{if(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([d],{type:"text/plain"})))return}catch(x){}try{fetch(U,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(x){}},true)})();</script>
-</body>
-</html>
-
 <script id="sp-wa-lang">
 /* sp-wa-lang: WhatsApp message in the visitor's language (country from the time zone, then the device language). */
 (function () {
@@ -578,6 +575,9 @@ r.addEventListener('click',function(e){
       if (!WA.test(url)) return url;
       var u = new URL(url, location.href), lang = visitorLang(), t = u.searchParams.get("text") || "";
       if (t && msgLang(t) === lang) return url;
+      /* 2026-12-16 (user): a message with an order number ("I just ordered #AGI-1208-8371") is never rewritten,
+         so the owner can match the WhatsApp message to the order e-mail */
+      if (/#[A-Z0-9]{1,8}-\d{3,4}-\d{2,6}\b/i.test(t)) return url;
       u.searchParams.set("text", translate(t, lang));
       return u.toString();
     } catch (e) { return url; }
@@ -601,3 +601,5 @@ r.addEventListener('click',function(e){
   };
 })();
 </script>
+</body>
+</html>
