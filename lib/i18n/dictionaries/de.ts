@@ -8,9 +8,9 @@ const de: Dict = {
         "Xtream IPTV: 130.000+ Sender und 140.000+ Filme & Serien in 4K. Xtream Codes Login, funktioniert mit jedem IPTV Player, sofortige Aktivierung und Support rund um die Uhr.",
     },
     preise: {
-      title: "Xtream IPTV Preise & Pakete | Ab 39,99 $",
+      title: "Xtream IPTV Preise & Pakete | Ab 39,99 €",
       description:
-        "Xtream IPTV ab 39,99 $: Bronze, Gold, Platinum & Exclusive. 25.000 bis 130.000+ Sender, 4K-Qualität, sofortige Lieferung. Anzahl der Verbindungen per + / − wählen.",
+        "Xtream IPTV ab 39,99 €: Bronze, Gold, Platin & Exklusiv. 25.000 bis 130.000+ Sender, 4K-Qualität, sofortige Lieferung. Anzahl der Verbindungen per + / − wählen.",
     },
     installation: {
       title: "Xtream IPTV Installationsanleitung – für alle Geräte",
@@ -133,8 +133,8 @@ const de: Dict = {
     connMore: "Verbindung hinzufügen",
     savings: "{amount} gespart",
     connNoteA: "1. Verbindung zum Normalpreis · jede weitere",
-    connNoteB: "15 % günstiger",
-    discount: "−15 %",
+    connNoteB: "10 % günstiger",
+    discount: "−10 %",
     order: "Jetzt bestellen",
     orderMessage:
       "Hallo! Ich möchte das Paket {plan} ({duration}) mit {connections} Verbindung(en) für {price} bestellen. Bitte teilen Sie mir die nächsten Schritte mit.",
@@ -143,8 +143,9 @@ const de: Dict = {
     badges: { popular: "Am beliebtesten", value: "Bester Preis" },
     plans: {
       bronze: {
+        name: "Bronze",
         duration: "12 Monate",
-        bonus: "",
+        bonus: "+3 Monate gratis",
         features: [
           "25.000+ TV-Sender", "100.000+ Filme & Serien", "4K / FHD / HD Qualität", "Alle US- & internationalen Sender",
           "Mit allen Geräten kompatibel", "TV-Programm (EPG)", "Netflix, Prime Video & mehr", "100 % stabile Server",
@@ -152,6 +153,7 @@ const de: Dict = {
         ],
       },
       gold: {
+        name: "Gold",
         duration: "15 Monate",
         bonus: "+3 Monate gratis",
         features: [
@@ -161,6 +163,7 @@ const de: Dict = {
         ],
       },
       platinum: {
+        name: "Platin",
         duration: "15 Monate",
         bonus: "+3 Monate gratis",
         features: [
@@ -170,8 +173,9 @@ const de: Dict = {
         ],
       },
       exclusive: {
+        name: "Exklusiv",
         duration: "24 Monate",
-        bonus: "+3 Monate gratis",
+        bonus: "",
         features: [
           "130.000+ TV-Sender", "140.000+ Filme & Serien", "4K / FHD / HD Qualität", "Alle internationalen Sender",
           "Mit allen Geräten kompatibel", "TV-Programm (EPG)", "Netflix, Prime Video & mehr", "100 % stabile Server",

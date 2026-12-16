@@ -49,8 +49,8 @@ export const siteConfig = {
     language: "tr",
     country: "TR",
     countryName: "Türkiye",
-    currency: "USD", // Fiyatlar USD olarak gösterilir (önceki sürümdeki gibi)
-    currencySymbol: "$",
+    currency: "EUR", // 2026-12-16: fiyatlar euro (agence-iptv.store paketleri)
+    currencySymbol: "€",
     ogLocale: "tr_TR",
   },
 

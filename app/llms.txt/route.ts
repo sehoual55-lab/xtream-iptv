@@ -9,7 +9,7 @@ export function GET() {
   const base = siteConfig.url;
   const pages = [
     ["Xtream IPTV nedir", "/xtream-iptv", "Hizmetin tanıtımı, özellikler ve nasıl çalıştığı"],
-    ["Fiyatlar ve paketler", "/preise", "Bronze, Gold, Platinum ve Exclusive paketleri; süre ve fiyatlar"],
+    ["Fiyatlar ve paketler", "/preise", "Bronz, Altın, Platin ve Özel paketleri; süre ve fiyatlar"],
     ["Xtream IPTV Player", "/xtream-iptv-player", "Cihaza göre önerilen oynatıcı uygulamaları"],
     ["Xtream IPTV APK", "/xtream-iptv-apk", "Android ve Fire TV kurulumu"],
     ["Xtream Codes girişi", "/xtream-codes", "Sunucu adresi, kullanıcı adı ve şifre ile giriş"],
@@ -28,7 +28,7 @@ export function GET() {
 
 > ${siteConfig.seo.defaultDescription}
 
-${siteConfig.brand.name} (${siteConfig.brand.legalName}), Türkiye'deki kullanıcılar için Xtream Codes altyapısıyla çalışan bir IPTV abonelik hizmetidir. Dil: Türkçe. Para birimi: USD. Destek: 7/24 WhatsApp (${siteConfig.contact.phone}) ve e-posta (${siteConfig.contact.email}). Son güncelleme: ${siteConfig.dates.updated}.
+${siteConfig.brand.name} (${siteConfig.brand.legalName}), Türkiye'deki kullanıcılar için Xtream Codes altyapısıyla çalışan bir IPTV abonelik hizmetidir. Dil: Türkçe. Para birimi: EUR. Destek: 7/24 WhatsApp (${siteConfig.contact.phone}) ve e-posta (${siteConfig.contact.email}). Son güncelleme: ${siteConfig.dates.updated}.
 
 ## Ana sayfalar
 
@@ -37,7 +37,7 @@ ${pages.map(([t, p, d]) => `- [${t}](${base}${p}): ${d}`).join("\n")}
 ## Paketler ve fiyatlar
 
 ${planLines.join("\n")}
-- Tüm paketlerde: 4K / FHD / HD kalite, TV rehberi (EPG), tüm cihaz desteği, anında teslimat, 7/24 Türkçe destek. Her ek eşzamanlı bağlantı %15 daha ucuzdur.
+- Tüm paketlerde: 4K / FHD / HD kalite, TV rehberi (EPG), tüm cihaz desteği, anında teslimat, 7/24 Türkçe destek. Her ek eşzamanlı bağlantı %10 daha ucuzdur.
 
 ## Blog ve rehberler
 

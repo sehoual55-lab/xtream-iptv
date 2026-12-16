@@ -60,7 +60,7 @@ export function StickyCta() {
       >
         <span className="flex-1 leading-tight">
           <span className="block whitespace-nowrap text-xs text-silver md:text-sm">
-            {t.from} <b className="font-display text-base text-white md:text-lg">$39.99</b>
+            {t.from} <b className="font-display text-base text-white md:text-lg">39,99 €</b>
           </span>
           <span className="hidden truncate text-xs text-silver-500 sm:block">{t.sub}</span>
         </span>

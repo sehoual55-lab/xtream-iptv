@@ -75,7 +75,7 @@ function PlanCard({ plan, index, t }: { plan: Plan; index: number; t: T }) {
   const [whole, cents] = formatPrice(total, cur).split(/(?=[.,]\d{2}\b)/);
 
   const orderMessage = fill(t.orderMessage, {
-    plan: plan.name,
+    plan: pt?.name ?? plan.name,
     duration: duration + (bonus ? " " + bonus : ""),
     connections,
     price: formatPrice(total, cur),
@@ -122,7 +122,7 @@ function PlanCard({ plan, index, t }: { plan: Plan; index: number; t: T }) {
           <div>
             <div className="flex items-center gap-2.5">
               <span className={cn("h-3 w-3 rounded-full bg-gradient-to-br", tier.dot, tier.ring)} />
-              <h3 className="font-display text-xl font-bold text-white">{plan.name}</h3>
+              <h3 className="font-display text-xl font-bold text-white">{pt?.name ?? plan.name}</h3>
             </div>
             <p className="mt-2 text-sm text-silver">{duration}</p>
           </div>

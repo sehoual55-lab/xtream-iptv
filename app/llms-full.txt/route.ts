@@ -22,7 +22,7 @@ export function GET() {
 
 > ${siteConfig.seo.defaultDescription}
 
-Site: ${base} · Dil: Türkçe · Para birimi: USD · Son güncelleme: ${siteConfig.dates.updated}
+Site: ${base} · Dil: Türkçe · Para birimi: EUR · Son güncelleme: ${siteConfig.dates.updated}
 Destek: WhatsApp ${siteConfig.contact.phone} · ${siteConfig.contact.email}
 
 ## Paketler ve fiyatlar

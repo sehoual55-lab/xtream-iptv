@@ -8,9 +8,9 @@ const nl: Dict = {
         "Xtream IPTV: 130.000+ zenders en 140.000+ films & series in 4K. Inloggen met Xtream Codes, werkt met elke IPTV-player, directe activatie en 24/7 support.",
     },
     preise: {
-      title: "Xtream IPTV prijzen & pakketten | Vanaf $39,99",
+      title: "Xtream IPTV prijzen & pakketten | Vanaf 39,99 €",
       description:
-        "Xtream IPTV vanaf $39,99: Bronze, Gold, Platinum & Exclusive. 25.000 tot 130.000+ zenders, 4K-kwaliteit, directe levering. Kies het aantal verbindingen met de + / − knop.",
+        "Xtream IPTV vanaf 39,99 €: Bronze, Gold, Platinum & Exclusive. 25.000 tot 130.000+ zenders, 4K-kwaliteit, directe levering. Kies het aantal verbindingen met de + / − knop.",
     },
     installation: {
       title: "Xtream IPTV installatiegids – op elk apparaat",
@@ -133,8 +133,8 @@ const nl: Dict = {
     connMore: "Verbinding toevoegen",
     savings: "{amount} voordeel",
     connNoteA: "1e verbinding tegen normale prijs · elke extra verbinding",
-    connNoteB: "15% goedkoper",
-    discount: "−15%",
+    connNoteB: "10% goedkoper",
+    discount: "−10%",
     order: "Bestel nu",
     orderMessage:
       "Hallo! Ik wil het pakket {plan} ({duration}) met {connections} verbinding(en) bestellen voor {price}. Kunt u mij de volgende stappen sturen?",
@@ -143,8 +143,9 @@ const nl: Dict = {
     badges: { popular: "Populairst", value: "Beste prijs" },
     plans: {
       bronze: {
+        name: "Bronze",
         duration: "12 maanden",
-        bonus: "",
+        bonus: "+3 maanden gratis",
         features: [
           "25.000+ tv-zenders", "100.000+ films & series", "4K / FHD / HD-kwaliteit", "Alle Amerikaanse & internationale zenders",
           "Werkt op alle apparaten", "Tv-gids (EPG)", "Netflix, Prime Video & meer", "100% stabiele servers",
@@ -152,6 +153,7 @@ const nl: Dict = {
         ],
       },
       gold: {
+        name: "Gold",
         duration: "15 maanden",
         bonus: "+3 maanden gratis",
         features: [
@@ -161,6 +163,7 @@ const nl: Dict = {
         ],
       },
       platinum: {
+        name: "Platinum",
         duration: "15 maanden",
         bonus: "+3 maanden gratis",
         features: [
@@ -170,8 +173,9 @@ const nl: Dict = {
         ],
       },
       exclusive: {
+        name: "Exclusive",
         duration: "24 maanden",
-        bonus: "+3 maanden gratis",
+        bonus: "",
         features: [
           "130.000+ tv-zenders", "140.000+ films & series", "4K / FHD / HD-kwaliteit", "Alle internationale zenders",
           "Werkt op alle apparaten", "Tv-gids (EPG)", "Netflix, Prime Video & meer", "100% stabiele servers",

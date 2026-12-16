@@ -27,7 +27,7 @@ export const blogPosts: BlogPost[] = [
     title: "Xtream IPTV Nedir? 2026 Tam Rehber, Kurulum ve Fiyatlar",
     seoTitle: "Xtream IPTV Nedir? 2026 Tam Rehber, Kurulum ve Fiyatlar",
     description:
-      "Xtream IPTV nedir, nasıl çalışır, hangi cihazlarda kullanılır? Kurulum adımları, paket fiyatları ($39.99'dan başlayan) ve sık sorulan sorular tek rehberde.",
+      "Xtream IPTV nedir, nasıl çalışır, hangi cihazlarda kullanılır? Kurulum adımları, paket fiyatları (39,99 €'dan başlayan) ve sık sorulan sorular tek rehberde.",
     keyword: "xtream iptv",
     category: "Rehber",
     date: "2026-10-15",
@@ -45,7 +45,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
             question: "Aynı anda kaç cihazda izleyebilirim?",
-            answer: "Standart paketler 1 bağlantı içerir. İkinci bir cihazda aynı anda izlemek için ek bağlantı eklemeniz gerekir; her ek bağlantı %15 daha ucuzdur."
+            answer: "Standart paketler 1 bağlantı içerir. İkinci bir cihazda aynı anda izlemek için ek bağlantı eklemeniz gerekir; her ek bağlantı %10 daha ucuzdur."
       },
       {
             question: "Giriş bilgilerimi ne kadar sürede alırım?",
@@ -113,16 +113,16 @@ Takıldığınız bir adım olursa 7/24 Türkçe destek ekibimiz [iletişim sayf
 
 ## Xtream IPTV Paketleri ve Fiyatları (2026)
 
-Tüm paketlerde kanal sayısı, film arşivi, 4K kalite, EPG ve 7/24 destek aynıdır; paketler yalnızca **süre** bakımından farklıdır. Uzun süreli paketlerde aylık maliyet belirgin şekilde düşer. Her ek bağlantı (aynı anda ikinci cihaz) %15 daha ucuzdur.
+Tüm paketlerde kanal sayısı, film arşivi, 4K kalite, EPG ve 7/24 destek aynıdır; paketler yalnızca **süre** bakımından farklıdır. Uzun süreli paketlerde aylık maliyet belirgin şekilde düşer. Her ek bağlantı (aynı anda ikinci cihaz) %10 daha ucuzdur.
 
 | Paket | Süre | Fiyat | Aylık maliyet | Bağlantı | |
 |---|---|---|---|---|---|
-| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Bronz** | 12 Ay + 3 Ay Ücretsiz | **39,99 €** | ≈ 2,67 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Altın** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **49,99 €** | ≈ 2,78 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Platin** | 15 Ay + 3 Ay Ücretsiz | **59,99 €** | ≈ 3,33 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Özel** 💎 En İyi Değer | 24 Ay | **84,99 €** | ≈ 3,54 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
 
-Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %15 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
+Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %10 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
 
 Paketlerin güncel ayrıntılarını [fiyatlar sayfasında](/preise) görebilirsiniz. Hangi paketin size uygun olduğundan emin değilseniz [WhatsApp üzerinden](https://wa.me/447412820613?text=Merhaba!%20Xtream%20IPTV%20aboneli%C4%9Fi%20ile%20ilgileniyorum.%20Bana%20yard%C4%B1mc%C4%B1%20olabilir%20misiniz%3F) yazabilirsiniz.
 
@@ -184,7 +184,7 @@ IPTV Smarters Pro, TiviMate, XCIPTV, GSE Smart IPTV ve benzeri Xtream Codes dest
 
 ### Aynı anda kaç cihazda izleyebilirim?
 
-Standart paketler 1 bağlantı içerir. İkinci bir cihazda aynı anda izlemek için ek bağlantı eklemeniz gerekir; her ek bağlantı %15 daha ucuzdur.
+Standart paketler 1 bağlantı içerir. İkinci bir cihazda aynı anda izlemek için ek bağlantı eklemeniz gerekir; her ek bağlantı %10 daha ucuzdur.
 
 ### Giriş bilgilerimi ne kadar sürede alırım?
 
@@ -213,7 +213,7 @@ Xtream IPTV, uydu ya da kablo aboneliğine ihtiyaç duymadan binlerce kanalı ve
     faqs: [
       {
             question: "Xtream IPTV kodları ücretsiz alınabilir mi?",
-            answer: "Paylaşılan ücretsiz kodlar genellikle birkaç saat çalışır ve güvenlik riski taşır. Kesintisiz izleme için size ait bir abonelik gerekir; 12 aylık paket $39.99'dan başlar."
+            answer: "Paylaşılan ücretsiz kodlar genellikle birkaç saat çalışır ve güvenlik riski taşır. Kesintisiz izleme için size ait bir abonelik gerekir; 12 aylık paket 39,99 €'dan başlar."
       },
       {
             question: "Kodlarım ne kadar sürede gelir?",
@@ -221,7 +221,7 @@ Xtream IPTV, uydu ya da kablo aboneliğine ihtiyaç duymadan binlerce kanalı ve
       },
       {
             question: "Aynı kodu TV ve telefonda kullanabilir miyim?",
-            answer: "Evet, ancak aynı anda değil. Standart paket 1 bağlantı içerir; eş zamanlı izleme için ek bağlantı ekleyebilirsiniz (%15 daha ucuz)."
+            answer: "Evet, ancak aynı anda değil. Standart paket 1 bağlantı içerir; eş zamanlı izleme için ek bağlantı ekleyebilirsiniz (%10 daha ucuz)."
       },
       {
             question: "Kodum çalışmayı bıraktı, ne yapmalıyım?",
@@ -258,16 +258,16 @@ Kısacası: kararlı yayın için kodunuzu doğrudan hizmeti sunan sağlayıcıd
 
 ## Paketler ve Fiyatlar (2026)
 
-Xtream IPTV'de tüm paketler aynı içeriği sunar: 25.000+ TV kanalı, 100.000+ film ve dizi, 4K/FHD/HD kalite, TV rehberi, tüm cihaz desteği, anında teslimat ve 7/24 Türkçe destek. Paketler yalnızca süre bakımından farklıdır; her ek bağlantı %15 daha ucuzdur.
+Xtream IPTV'de tüm paketler aynı içeriği sunar: 25.000+ TV kanalı, 100.000+ film ve dizi, 4K/FHD/HD kalite, TV rehberi, tüm cihaz desteği, anında teslimat ve 7/24 Türkçe destek. Paketler yalnızca süre bakımından farklıdır; her ek bağlantı %10 daha ucuzdur.
 
 | Paket | Süre | Fiyat | Aylık maliyet | Bağlantı | |
 |---|---|---|---|---|---|
-| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Bronz** | 12 Ay + 3 Ay Ücretsiz | **39,99 €** | ≈ 2,67 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Altın** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **49,99 €** | ≈ 2,78 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Platin** | 15 Ay + 3 Ay Ücretsiz | **59,99 €** | ≈ 3,33 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Özel** 💎 En İyi Değer | 24 Ay | **84,99 €** | ≈ 3,54 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
 
-Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %15 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
+Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %10 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
 
 Ayrıntılar için [fiyatlar sayfası](/preise). Siparişinizi ilettikten sonra kodlarınız WhatsApp üzerinden dakikalar içinde gelir.
 
@@ -350,7 +350,7 @@ Bu ayarlar cihazdan cihaza küçük farklılıklar gösterir; cihaz bazlı anlat
 
 ### Xtream IPTV kodları ücretsiz alınabilir mi?
 
-Paylaşılan ücretsiz kodlar genellikle birkaç saat çalışır ve güvenlik riski taşır. Kesintisiz izleme için size ait bir abonelik gerekir; 12 aylık paket $39.99'dan başlar.
+Paylaşılan ücretsiz kodlar genellikle birkaç saat çalışır ve güvenlik riski taşır. Kesintisiz izleme için size ait bir abonelik gerekir; 12 aylık paket 39,99 €'dan başlar.
 
 ### Kodlarım ne kadar sürede gelir?
 
@@ -358,7 +358,7 @@ Paylaşılan ücretsiz kodlar genellikle birkaç saat çalışır ve güvenlik r
 
 ### Aynı kodu TV ve telefonda kullanabilir miyim?
 
-Evet, ancak aynı anda değil. Standart paket 1 bağlantı içerir; eş zamanlı izleme için ek bağlantı ekleyebilirsiniz (%15 daha ucuz).
+Evet, ancak aynı anda değil. Standart paket 1 bağlantı içerir; eş zamanlı izleme için ek bağlantı ekleyebilirsiniz (%10 daha ucuz).
 
 ### Kodum çalışmayı bıraktı, ne yapmalıyım?
 
@@ -381,7 +381,7 @@ Xtream IPTV kodları üç basit bilgiden oluşur ve doğru kaynaktan alındığ�
     title: "Xtream IPTV Kullanıcı Adı ve Şifre: Nedir, Nereden Alınır? 2026",
     seoTitle: "Xtream IPTV Kullanıcı Adı ve Şifre: Nedir, Nereden Alınır?",
     description:
-      "Xtream IPTV kullanıcı adı ve şifre nasıl alınır, nereye girilir, unutulursa ne yapılır? Güvenli giriş, sık hatalar ve $39.99'dan başlayan paketler.",
+      "Xtream IPTV kullanıcı adı ve şifre nasıl alınır, nereye girilir, unutulursa ne yapılır? Güvenli giriş, sık hatalar ve 39,99 €'dan başlayan paketler.",
     keyword: "xtream iptv kullanıcı adı şifre",
     category: "Bilgi",
     date: "2026-10-13",
@@ -391,7 +391,7 @@ Xtream IPTV kodları üç basit bilgiden oluşur ve doğru kaynaktan alındığ�
     faqs: [
       {
             question: "Xtream IPTV kullanıcı adı ve şifre ücretsiz alınabilir mi?",
-            answer: "Paylaşılan ücretsiz listeler kısa sürede kapanır ve risk taşır. Kalıcı izleme için size ait bir abonelik gerekir; 12 aylık paket $39.99'dan başlar."
+            answer: "Paylaşılan ücretsiz listeler kısa sürede kapanır ve risk taşır. Kalıcı izleme için size ait bir abonelik gerekir; 12 aylık paket 39,99 €'dan başlar."
       },
       {
             question: "Bilgilerim ne zaman gelir?",
@@ -403,7 +403,7 @@ Xtream IPTV kodları üç basit bilgiden oluşur ve doğru kaynaktan alındığ�
       },
       {
             question: "Aynı kullanıcı adıyla iki cihazda izleyebilir miyim?",
-            answer: "Farklı zamanlarda evet; aynı anda izlemek için ek bağlantı gerekir (%15 daha ucuz)."
+            answer: "Farklı zamanlarda evet; aynı anda izlemek için ek bağlantı gerekir (%10 daha ucuz)."
       },
       {
             question: "Kullanıcı adı ve şifre hangi uygulamalarda çalışır?",
@@ -441,16 +441,16 @@ Bu bilgiler yalnızca size aittir; paket süresi boyunca (12, 15 veya 24 ay) de�
 
 ## Paketler ve Fiyatlar (2026)
 
-Tüm paketlerde 25.000+ TV kanalı, 100.000+ film ve dizi, 4K/FHD/HD kalite, TV rehberi, tüm cihaz desteği, anında teslimat ve 7/24 Türkçe destek dahildir. Paketler yalnızca süre bakımından farklıdır; her ek bağlantı %15 daha ucuzdur.
+Tüm paketlerde 25.000+ TV kanalı, 100.000+ film ve dizi, 4K/FHD/HD kalite, TV rehberi, tüm cihaz desteği, anında teslimat ve 7/24 Türkçe destek dahildir. Paketler yalnızca süre bakımından farklıdır; her ek bağlantı %10 daha ucuzdur.
 
 | Paket | Süre | Fiyat | Aylık maliyet | Bağlantı | |
 |---|---|---|---|---|---|
-| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Bronz** | 12 Ay + 3 Ay Ücretsiz | **39,99 €** | ≈ 2,67 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Altın** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **49,99 €** | ≈ 2,78 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Platin** | 15 Ay + 3 Ay Ücretsiz | **59,99 €** | ≈ 3,33 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Özel** 💎 En İyi Değer | 24 Ay | **84,99 €** | ≈ 3,54 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
 
-Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %15 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
+Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %10 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
 
 Güncel paket ayrıntıları için [fiyatlar sayfası](/preise).
 
@@ -533,7 +533,7 @@ Yenilemeyi erken yaptığınızda kalan günleriniz kaybolmaz; yeni süre mevcut
 
 ### Xtream IPTV kullanıcı adı ve şifre ücretsiz alınabilir mi?
 
-Paylaşılan ücretsiz listeler kısa sürede kapanır ve risk taşır. Kalıcı izleme için size ait bir abonelik gerekir; 12 aylık paket $39.99'dan başlar.
+Paylaşılan ücretsiz listeler kısa sürede kapanır ve risk taşır. Kalıcı izleme için size ait bir abonelik gerekir; 12 aylık paket 39,99 €'dan başlar.
 
 ### Bilgilerim ne zaman gelir?
 
@@ -545,7 +545,7 @@ Evet. Destek ekibine yazmanız yeterlidir; şifreniz yenilenip size iletilir.
 
 ### Aynı kullanıcı adıyla iki cihazda izleyebilir miyim?
 
-Farklı zamanlarda evet; aynı anda izlemek için ek bağlantı gerekir (%15 daha ucuz).
+Farklı zamanlarda evet; aynı anda izlemek için ek bağlantı gerekir (%10 daha ucuz).
 
 ### Kullanıcı adı ve şifre hangi uygulamalarda çalışır?
 
@@ -590,7 +590,7 @@ Xtream IPTV kullanıcı adı ve şifreniz, aboneliğinizle birlikte size özel o
       },
       {
             question: "Birden fazla cihazda izleyebilir miyim?",
-            answer: "Aynı anda ikinci cihaz için ek bağlantı gerekir; ek bağlantılar %15 daha ucuzdur. Farklı zamanlarda farklı cihazlardan tek bağlantıyla izlemek mümkündür."
+            answer: "Aynı anda ikinci cihaz için ek bağlantı gerekir; ek bağlantılar %10 daha ucuzdur. Farklı zamanlarda farklı cihazlardan tek bağlantıyla izlemek mümkündür."
       }
 ],
     content: `"**Günlük güncel çalışan Xtream IPTV kodları**" araması yapıyorsanız büyük ihtimalle daha önce bir kod listesi bulup birkaç saat izledikten sonra "yetkisiz giriş" ya da "sunucu bulunamadı" hatasıyla karşılaştınız. Bu yazıda bu kodların nereden geldiğini, neden hep kesildiğini, ne gibi riskler taşıdığını ve her gün yeni kod aramak yerine kalıcı bir çözüme nasıl geçebileceğinizi açıklıyoruz.
@@ -657,18 +657,18 @@ Güvenli ve kararlı kodlar hakkında daha fazla bilgi için [Xtream IPTV kodlar
 
 ## Paketler ve Fiyatlar (2026)
 
-Aşağıdaki paketlerin tamamında aynı içerik ve aynı kalite bulunur; yalnızca süre değişir. Uzun süre seçtikçe aylık maliyet düşer. Her ek bağlantı %15 daha ucuzdur.
+Aşağıdaki paketlerin tamamında aynı içerik ve aynı kalite bulunur; yalnızca süre değişir. Uzun süre seçtikçe aylık maliyet düşer. Her ek bağlantı %10 daha ucuzdur.
 
 | Paket | Süre | Fiyat | Aylık maliyet | Bağlantı | |
 |---|---|---|---|---|---|
-| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Bronz** | 12 Ay + 3 Ay Ücretsiz | **39,99 €** | ≈ 2,67 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Altın** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **49,99 €** | ≈ 2,78 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Platin** | 15 Ay + 3 Ay Ücretsiz | **59,99 €** | ≈ 3,33 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Özel** 💎 En İyi Değer | 24 Ay | **84,99 €** | ≈ 3,54 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
 
-Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %15 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
+Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %10 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
 
-Bir yıllık Bronze paketin aylık maliyeti yaklaşık **3,33 dolar**dır; 24 aylık Exclusive paketinde ise bu rakam yaklaşık 3,15 dolara iner. Güncel ayrıntılar için [fiyatlar sayfasına](/preise) bakın.
+Bronz paketin (12 + 3 ay) aylık maliyeti yaklaşık **2,67 €**, Altın paketinki (15 + 3 ay) yaklaşık 2,78 €'dur. Güncel ayrıntılar için [fiyatlar sayfasına](/preise) bakın.
 
 ## Satın Aldıktan Sonra Kurulum
 
@@ -734,7 +734,7 @@ Hayır. Sunucu adresi, kullanıcı adı ve şifreniz seçtiğiniz süre boyunca 
 
 ### Birden fazla cihazda izleyebilir miyim?
 
-Aynı anda ikinci cihaz için ek bağlantı gerekir; ek bağlantılar %15 daha ucuzdur. Farklı zamanlarda farklı cihazlardan tek bağlantıyla izlemek mümkündür.
+Aynı anda ikinci cihaz için ek bağlantı gerekir; ek bağlantılar %10 daha ucuzdur. Farklı zamanlarda farklı cihazlardan tek bağlantıyla izlemek mümkündür.
 
 ## Hızlı Kontrol Listesi
 
@@ -854,16 +854,16 @@ Hangi uygulamanın hangi cihazda en iyi performansı verdiğini [player sayfamı
 
 ## Paketler ve Fiyatlar (2026)
 
-Tüm paketler aynı içeriği sunar; fark yalnızca süredir. Uzun süre seçtikçe aylık maliyet düşer. Her ek bağlantı %15 daha ucuzdur.
+Tüm paketler aynı içeriği sunar; fark yalnızca süredir. Uzun süre seçtikçe aylık maliyet düşer. Her ek bağlantı %10 daha ucuzdur.
 
 | Paket | Süre | Fiyat | Aylık maliyet | Bağlantı | |
 |---|---|---|---|---|---|
-| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Bronz** | 12 Ay + 3 Ay Ücretsiz | **39,99 €** | ≈ 2,67 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Altın** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **49,99 €** | ≈ 2,78 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Platin** | 15 Ay + 3 Ay Ücretsiz | **59,99 €** | ≈ 3,33 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Özel** 💎 En İyi Değer | 24 Ay | **84,99 €** | ≈ 3,54 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
 
-Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %15 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
+Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %10 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
 
 Güncel ayrıntılar için [fiyatlar sayfasına](/preise) göz atın.
 
@@ -1003,7 +1003,7 @@ Aşağıdaki tabloda Xtream IPTV'nin sunduğu özellikleri listeledik. Atak IPTV
 | Cihaz desteği | Tüm cihazlar | ? |
 | Destek | 7/24 Türkçe | ? |
 | Teslimat | Anında | ? |
-| Başlangıç fiyatı | $39.99 / 12 ay | ? |
+| Başlangıç fiyatı | 39,99 € / 12 + 3 ay | ? |
 
 Bir hizmetin bu sorulara "evet, dahil" diyebilmesi, uzun vadede kesintisiz izleme anlamına gelir.
 
@@ -1019,16 +1019,16 @@ Bu üç sorunun ortak çözümü, kararlı altyapıya ve gerçek bir destek ekib
 
 ## Xtream IPTV Paketleri ve Fiyatları
 
-Tüm paketlerde aynı kanal arşivi, aynı film-dizi kütüphanesi, 4K kalite, EPG ve 7/24 destek bulunur. Paketler yalnızca süre bakımından farklılaşır; uzun süreli paketlerde aylık maliyet düşer. Her ek bağlantı %15 daha ucuzdur.
+Tüm paketlerde aynı kanal arşivi, aynı film-dizi kütüphanesi, 4K kalite, EPG ve 7/24 destek bulunur. Paketler yalnızca süre bakımından farklılaşır; uzun süreli paketlerde aylık maliyet düşer. Her ek bağlantı %10 daha ucuzdur.
 
 | Paket | Süre | Fiyat | Aylık maliyet | Bağlantı | |
 |---|---|---|---|---|---|
-| **Bronze** | 12 Ay | **$39.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Gold** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **$49.99** | ≈ $2,78 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Platinum** | 15 Ay + 3 Ay Ücretsiz | **$59.99** | ≈ $3,33 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
-| **Exclusive** 💎 En İyi Değer | 24 Ay + 3 Ay Ücretsiz | **$84.99** | ≈ $3,15 | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Bronz** | 12 Ay + 3 Ay Ücretsiz | **39,99 €** | ≈ 2,67 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Bronze%20paketini%20%2812%20Ay%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2439.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Altın** ⭐ En Popüler | 15 Ay + 3 Ay Ücretsiz | **49,99 €** | ≈ 2,78 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Gold%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2449.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Platin** | 15 Ay + 3 Ay Ücretsiz | **59,99 €** | ≈ 3,33 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Platinum%20paketini%20%2815%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2459.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
+| **Özel** 💎 En İyi Değer | 24 Ay | **84,99 €** | ≈ 3,54 € | 1 | [Sipariş Ver »](https://wa.me/447412820613?text=Merhaba!%20Exclusive%20paketini%20%2824%20Ay%20%2B3%20Ay%20%C3%9Ccretsiz%29%201%20ba%C4%9Flant%C4%B1%20ile%20%2484.99%20kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda%20almak%20istiyorum.%20L%C3%BCtfen%20sonraki%20ad%C4%B1mlar%C4%B1%20iletin.) |
 
-Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %15 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
+Tüm paketlere dahil: 25.000+ TV kanalı · 100.000+ film ve dizi · 4K / FHD / HD · TV rehberi (EPG) · tüm cihazlar · anında teslimat · 7/24 Türkçe destek. Her ek bağlantı %10 daha ucuzdur. Aylık maliyetler ücretsiz aylar dahil hesaplanmıştır.
 
 Güncel paket ayrıntıları için [fiyatlar sayfasını](/preise) ziyaret edebilirsiniz.
 
@@ -1058,7 +1058,7 @@ Hızlı internetin önemini de unutmayın: 4K yayın için en az 25 Mbps öneriy
 
 IPTV paketlerini karşılaştırırken yalnızca etiket fiyatına bakmak yanıltıcıdır. Doğru ölçü **aylık maliyet** ve bu maliyete karşılık aldığınız kararlılıktır. Basit bir hesap şöyle yapılır:
 
-1. Paket fiyatını toplam ay sayısına bölün (ücretsiz aylar dahil). Örneğin 15 ay + 3 ay ücretsiz sunan $49.99'lık Gold paketi 18 aya bölündüğünde aylık yaklaşık **2,78 dolar** eder.
+1. Paket fiyatını toplam ay sayısına bölün (ücretsiz aylar dahil). Örneğin 15 ay + 3 ay ücretsiz sunan 49,99 €'luk Altın paketi 18 aya bölündüğünde aylık yaklaşık **2,78 dolar** eder.
 2. Bu rakamı, aynı kanalları ayrı ayrı platformlardan almanın maliyetiyle karşılaştırın.
 3. Kesinti yaşadığınız ay sayısını ekleyin: İki ayı kesintiyle geçen 12 aylık ucuz bir paket, aslında 10 aylık bir hizmet için ödeme yaptığınız anlamına gelir.
 

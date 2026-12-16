@@ -30,6 +30,7 @@ export const plans: Plan[] = [
     name: "Bronze",
     price: 39.99,
     duration: "12 Ay",
+    bonus: "+3 Ay Ücretsiz",
     connections: 1,
     channels: "25.000+",
     movies: "100.000+",
@@ -97,7 +98,6 @@ export const plans: Plan[] = [
     name: "Exclusive",
     price: 84.99,
     duration: "24 Ay",
-    bonus: "+3 Ay Ücretsiz",
     connections: 1,
     channels: "130.000+",
     movies: "140.000+",
@@ -120,13 +120,13 @@ export const plans: Plan[] = [
 /**
  * Bağlantı sistemi (+ / −):
  * İlk bağlantı normal taban fiyatındadır.
- * Her EK eşzamanlı bağlantı taban fiyat üzerinden %15 indirim alır.
+ * Her EK eşzamanlı bağlantı taban fiyatın %90'ıdır (%10 indirim); toplam ,99 ile biter (2026-12-16).
  */
 export const connectionConfig = {
   min: 1,
   max: 5,
-  /** Her ek bağlantıya uygulanan indirim (0.15 = %15) */
-  additionalDiscount: 0.15,
+  /** Her ek bağlantıya uygulanan indirim (0.1 = %10) */
+  additionalDiscount: 0.1,
 };
 
 /**
@@ -136,7 +136,8 @@ export function calcPrice(basePrice: number, connections: number): number {
   const c = Math.max(connectionConfig.min, Math.min(connectionConfig.max, connections));
   const additional = (c - 1) * basePrice * (1 - connectionConfig.additionalDiscount);
   const total = basePrice + additional;
-  return Math.round(total * 100) / 100;
+  if (c <= 1) return basePrice;
+  return Math.round((Math.round(total) - 0.01) * 100) / 100;
 }
 
 /** İndirimsiz fiyat (taban fiyat × bağlantı) – tasarruf göstergesi için. */
@@ -145,6 +146,7 @@ export function calcFullPrice(basePrice: number, connections: number): number {
   return Math.round(basePrice * c * 100) / 100;
 }
 
-export function formatPrice(price: number, symbol = "$"): string {
-  return `${symbol}${price.toFixed(2)}`;
+export function formatPrice(price: number, symbol = "€"): string {
+  void symbol;
+  return `${price.toFixed(2).replace(".", ",")} €`;
 }

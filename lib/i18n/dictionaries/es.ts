@@ -8,9 +8,9 @@ const es: Dict = {
         "Xtream IPTV: más de 130.000 canales y más de 140.000 películas y series en 4K. Acceso con Xtream Codes, compatible con cualquier reproductor IPTV, activación inmediata y soporte 24/7.",
     },
     preise: {
-      title: "Precios y planes de Xtream IPTV | Desde 39,99 $",
+      title: "Precios y planes de Xtream IPTV | Desde 39,99 €",
       description:
-        "Xtream IPTV desde 39,99 $: Bronze, Gold, Platinum y Exclusive. De 25.000 a más de 130.000 canales, calidad 4K, entrega inmediata. Elige el número de conexiones con el selector + / −.",
+        "Xtream IPTV desde 39,99 €: Bronce, Oro, Platino y Exclusivo. De 25.000 a más de 130.000 canales, calidad 4K, entrega inmediata. Elige el número de conexiones con el selector + / −.",
     },
     installation: {
       title: "Guía de instalación de Xtream IPTV – en todos los dispositivos",
@@ -133,8 +133,8 @@ const es: Dict = {
     connMore: "Añadir una conexión",
     savings: "ahorras {amount}",
     connNoteA: "1.ª conexión a precio normal · cada conexión extra",
-    connNoteB: "un 15 % más barata",
-    discount: "−15 %",
+    connNoteB: "un 10 % más barata",
+    discount: "−10 %",
     order: "Comprar ahora",
     orderMessage:
       "¡Hola! Quiero contratar el plan {plan} ({duration}) con {connections} conexión(es) por {price}. Por favor, indíquenme los siguientes pasos.",
@@ -143,8 +143,9 @@ const es: Dict = {
     badges: { popular: "El más popular", value: "Mejor precio" },
     plans: {
       bronze: {
+        name: "Bronce",
         duration: "12 meses",
-        bonus: "",
+        bonus: "+3 meses gratis",
         features: [
           "Más de 25.000 canales de TV", "Más de 100.000 películas y series", "Calidad 4K / FHD / HD", "Todos los canales de EE. UU. e internacionales",
           "Compatible con todos los dispositivos", "Guía de TV (EPG)", "Netflix, Prime Video y más", "Servidores 100 % estables",
@@ -152,6 +153,7 @@ const es: Dict = {
         ],
       },
       gold: {
+        name: "Oro",
         duration: "15 meses",
         bonus: "+3 meses gratis",
         features: [
@@ -161,6 +163,7 @@ const es: Dict = {
         ],
       },
       platinum: {
+        name: "Platino",
         duration: "15 meses",
         bonus: "+3 meses gratis",
         features: [
@@ -170,8 +173,9 @@ const es: Dict = {
         ],
       },
       exclusive: {
+        name: "Exclusivo",
         duration: "24 meses",
-        bonus: "+3 meses gratis",
+        bonus: "",
         features: [
           "Más de 130.000 canales de TV", "Más de 140.000 películas y series", "Calidad 4K / FHD / HD", "Todos los canales internacionales",
           "Compatible con todos los dispositivos", "Guía de TV (EPG)", "Netflix, Prime Video y más", "Servidores 100 % estables",

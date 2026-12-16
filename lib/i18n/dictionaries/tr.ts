@@ -11,9 +11,9 @@ const tr = {
         "Xtream IPTV: 130.000+ kanal ve 140.000+ film & dizi 4K kalitede. Xtream Codes girişi, tüm cihazlarda Xtream IPTV Player desteği, anında aktivasyon ve 7/24 destek.",
     },
     preise: {
-      title: "Xtream IPTV Fiyatları & Paketler | $39.99'dan başlayan",
+      title: "Xtream IPTV Fiyatları & Paketler | 39,99 €'dan başlayan",
       description:
-        "Xtream IPTV $39.99'dan: Bronze, Gold, Platinum & Exclusive. 25.000–130.000+ kanal, 4K kalite, anında teslimat. Bağlantı sayını + / − seçici ile belirle.",
+        "Xtream IPTV 39,99 €'dan: Bronz, Altın, Platin & Özel. 25.000–130.000+ kanal, 4K kalite, anında teslimat. Bağlantı sayını + / − seçici ile belirle.",
     },
     installation: {
       title: "Xtream IPTV Kurulum Rehberi – Tüm Cihazlarda",
@@ -136,8 +136,8 @@ const tr = {
     connMore: "Bağlantı ekle",
     savings: "{amount} tasarruf",
     connNoteA: "İlk bağlantı normal fiyat · her ek bağlantı",
-    connNoteB: "%15 daha ucuz",
-    discount: "−%15",
+    connNoteB: "%10 daha ucuz",
+    discount: "−%10",
     order: "Hemen Sipariş Ver",
     orderMessage:
       "Merhaba! {plan} paketini ({duration}) {connections} bağlantı ile {price} karşılığında almak istiyorum. Lütfen sonraki adımları iletin.",
@@ -146,8 +146,9 @@ const tr = {
     badges: { popular: "En Popüler", value: "En İyi Değer" },
     plans: {
       bronze: {
+        name: "Bronz",
         duration: "12 Ay",
-        bonus: "",
+        bonus: "+3 Ay Ücretsiz",
         features: [
           "25.000+ TV Kanalı", "100.000+ Film & Dizi", "4K / FHD / HD Kalite", "Tüm ABD & uluslararası kanallar",
           "Tüm cihazlarla uyumlu", "TV Rehberi (EPG)", "Netflix, Prime Video & daha fazlası", "%100 kararlı sunucular",
@@ -155,6 +156,7 @@ const tr = {
         ],
       },
       gold: {
+        name: "Altın",
         duration: "15 Ay",
         bonus: "+3 Ay Ücretsiz",
         features: [
@@ -164,6 +166,7 @@ const tr = {
         ],
       },
       platinum: {
+        name: "Platin",
         duration: "15 Ay",
         bonus: "+3 Ay Ücretsiz",
         features: [
@@ -173,8 +176,9 @@ const tr = {
         ],
       },
       exclusive: {
+        name: "Özel",
         duration: "24 Ay",
-        bonus: "+3 Ay Ücretsiz",
+        bonus: "",
         features: [
           "130.000+ TV Kanalı", "140.000+ Film & Dizi", "4K / FHD / HD Kalite", "Tüm uluslararası kanallar",
           "Tüm cihazlarla uyumlu", "TV Rehberi (EPG)", "Netflix, Prime Video & daha fazlası", "%100 kararlı sunucular",
