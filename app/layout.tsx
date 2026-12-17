@@ -89,7 +89,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen font-sans">
         <script src="/wa-lang.js" defer />
-        {/* WA-ORDER */}<Script src="/wa-order.js?v=wa2n" strategy="beforeInteractive" />
+        {/* WA-ORDER */}<Script src="/wa-order.js?v=wa2nt" strategy="beforeInteractive" />
         <Header />
         <main>{children}</main>
         <Footer />
