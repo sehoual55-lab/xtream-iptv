@@ -10,7 +10,7 @@
 
   var CONFIG = {
     ENDPOINT: "https://script.google.com/macros/s/AKfycbwbx3CmqXZn6lL6vgfV8-bniygvGXVJ-oGFQ5NOk-j9LX-IE2oyJ5Go2wB8KNXoQ9VUSw/exec",
-    WHATSAPP: "447412820613",
+    WHATSAPP: "447412836986",
     CURRENCY: "$",
     EXTRA_FACTOR: 0.85,   // each extra connection costs 85% of base (15% discount)
     CONN_MIN: 1, CONN_MAX: 5,
