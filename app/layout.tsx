@@ -89,13 +89,13 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen font-sans">
         <script src="/wa-lang.js" defer />
-        {/* WA-ORDER */}<Script src="/wa-order.js?v=9" strategy="beforeInteractive" />
+        {/* WA-ORDER */}<Script src="/wa-order.js?v=wa2" strategy="beforeInteractive" />
         <Header />
         <main>{children}</main>
         <Footer />
         <StickyCta />
         <WhatsAppFloat />
-        <Script src="/xtream-checkout.js" strategy="afterInteractive" />
+        {/* 2026-12-17 owner: no checkout popup any more (xtream-checkout.js kept, not loaded): orders via WhatsApp only */}
       </body>
     </html>
   );
