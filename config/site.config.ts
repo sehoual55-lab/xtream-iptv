@@ -29,9 +29,9 @@ export const siteConfig = {
   // ── İletişim ───────────────────────────────────────────────────────────────
   contact: {
     // Telefon (uluslararası, ülke koduyla)
-    phone: "+44 7412 836986",
-    phoneRaw: "447412836986",
-    whatsapp: "447412836986",
+    phone: "+1 (661) 541-3954",
+    phoneRaw: "16615413954",
+    whatsapp: "16615413954",
     email: "destek@xtream-iptv.store",
     // WhatsApp sohbetinde önceden doldurulan varsayılan mesaj
     whatsappDefaultMessage:
