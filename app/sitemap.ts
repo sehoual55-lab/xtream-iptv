@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/", priority: 1.0, freq: "daily" },
     { path: "/xtream-iptv", priority: 0.95, freq: "weekly" },
     { path: "/preise", priority: 0.9, freq: "weekly" },
+    { path: "/best-iptv-streaming-service", priority: 0.85, freq: "weekly" },
     { path: "/xtream-iptv-player", priority: 0.85, freq: "weekly" },
     { path: "/xtream-iptv-apk", priority: 0.85, freq: "weekly" },
     { path: "/xtream-codes", priority: 0.85, freq: "weekly" },
